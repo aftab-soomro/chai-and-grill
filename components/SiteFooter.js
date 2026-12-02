@@ -8,7 +8,7 @@ export default function SiteFooter({ settings }) {
     <footer className="mt-20 bg-chai-950 text-cream-200">
       <div className="container-page grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4">
         <div className="lg:col-span-2">
-          <Logo inverted />
+          <Logo inverted size={56} />
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-cream-300">
             Kadak chai, coal-fired BBQ and karahi made fresh to order. Now online — no more waiting for a
             WhatsApp reply to confirm your order.
