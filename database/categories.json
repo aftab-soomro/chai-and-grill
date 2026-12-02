@@ -1,0 +1,92 @@
+[
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835df2"
+    },
+    "name": "Chai & Drinks",
+    "slug": "chai-and-drinks",
+    "sortOrder": 1,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.164Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.164Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835df3"
+    },
+    "name": "Paratha & Breakfast",
+    "slug": "paratha-and-breakfast",
+    "sortOrder": 2,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.165Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.165Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835df4"
+    },
+    "name": "BBQ & Grill",
+    "slug": "bbq-and-grill",
+    "sortOrder": 3,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.166Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.166Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835df5"
+    },
+    "name": "Karahi & Handi",
+    "slug": "karahi-and-handi",
+    "sortOrder": 4,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.166Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.166Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835df6"
+    },
+    "name": "Rolls & Burgers",
+    "slug": "rolls-and-burgers",
+    "sortOrder": 5,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.166Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.166Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835df7"
+    },
+    "name": "Deals",
+    "slug": "deals",
+    "sortOrder": 6,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.166Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.166Z"
+    }
+  }
+]

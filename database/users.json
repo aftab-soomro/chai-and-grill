@@ -1,0 +1,58 @@
+[
+  {
+    "_id": {
+      "$oid": "6b0ff28580df6ad033835dee"
+    },
+    "name": "Admin",
+    "email": "admin@chaiandgrill.pk",
+    "phone": "03001110000",
+    "passwordHash": "$2b$10$A1.HpZsinyR/vCQMZ5sjLe.xAo3vxHYc4ULaOHM2XAoVeI1yn/Vle",
+    "role": "admin",
+    "createdAt": {
+      "$date": "2026-12-02T10:27:17.856Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28680df6ad033835def"
+    },
+    "name": "Ahmed Khan",
+    "email": "customer@test.pk",
+    "phone": "03001234567",
+    "passwordHash": "$2b$10$a9qeuiZzLobyR1dmG/zHkOb2NvbWD02ukrPaQamyQhkY1EzSMDL7e",
+    "role": "customer",
+    "createdAt": {
+      "$date": "2026-12-02T10:27:18.162Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28680df6ad033835df0"
+    },
+    "name": "Ayesha Malik",
+    "email": "ayesha@test.pk",
+    "phone": "03211234567",
+    "passwordHash": "$2b$10$ndczA41PmNEEQ9V08MA3cuAbNXdzWMd5LAm.J.AtW9nLlOaMs4QvO",
+    "role": "customer",
+    "createdAt": {
+      "$date": "2026-12-02T10:27:18.563Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28680df6ad033835df1"
+    },
+    "name": "Bilal Hussain",
+    "email": "bilal@test.pk",
+    "phone": "03331234567",
+    "passwordHash": "$2b$10$syDxBrt8boi4RSdQSjuAGuDKeizRc6D4m0X8o7Z1wiOnQ9WhmWBh2",
+    "role": "customer",
+    "createdAt": {
+      "$date": "2026-12-02T10:27:18.936Z"
+    },
+    "__v": 0
+  }
+]

@@ -1,0 +1,604 @@
+[
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835e1e"
+    },
+    "orderNumber": "CG-1001",
+    "user": {
+      "$oid": "6b0ff28680df6ad033835def"
+    },
+    "items": [
+      {
+        "menuItem": {
+          "$oid": "6b0ff28780df6ad033835e1a"
+        },
+        "name": "Family BBQ Deal",
+        "price": 3999,
+        "quantity": 1
+      },
+      {
+        "menuItem": {
+          "$oid": "6b0ff28780df6ad033835dfb"
+        },
+        "name": "Mint Margarita",
+        "price": 350,
+        "quantity": 2
+      }
+    ],
+    "subtotal": 4699,
+    "deliveryCharge": 0,
+    "total": 4699,
+    "customer": {
+      "name": "Ahmed Khan",
+      "phone": "03001234567",
+      "altPhone": "",
+      "address": "House 45-B, Block C, Johar Town",
+      "streetAddress": "Street 12, near Emporium Mall",
+      "notes": "Please bring extra raita"
+    },
+    "paymentMethod": "COD",
+    "paymentStatus": "PAID",
+    "paymentRef": "",
+    "paidAt": {
+      "$date": "2026-11-26T08:15:19.678Z"
+    },
+    "status": "DELIVERED",
+    "statusHistory": [
+      {
+        "status": "RECEIVED",
+        "at": {
+          "$date": "2026-11-26T07:27:19.678Z"
+        }
+      },
+      {
+        "status": "PREPARING",
+        "at": {
+          "$date": "2026-11-26T07:31:19.678Z"
+        }
+      },
+      {
+        "status": "OUT_FOR_DELIVERY",
+        "at": {
+          "$date": "2026-11-26T07:49:19.678Z"
+        }
+      },
+      {
+        "status": "DELIVERED",
+        "at": {
+          "$date": "2026-11-26T08:15:19.678Z"
+        }
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-11-26T07:27:19.678Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-26T07:27:19.678Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835e1f"
+    },
+    "orderNumber": "CG-1002",
+    "user": {
+      "$oid": "6b0ff28680df6ad033835df0"
+    },
+    "items": [
+      {
+        "menuItem": {
+          "$oid": "6b0ff28780df6ad033835e0e"
+        },
+        "name": "Chicken Karahi (Full)",
+        "price": 2650,
+        "quantity": 1
+      },
+      {
+        "menuItem": {
+          "$oid": "6b0ff28780df6ad033835dff"
+        },
+        "name": "Soft Drink (345 ml)",
+        "price": 120,
+        "quantity": 4
+      }
+    ],
+    "subtotal": 3130,
+    "deliveryCharge": 0,
+    "total": 3130,
+    "customer": {
+      "name": "Ayesha Malik",
+      "phone": "03211234567",
+      "altPhone": "",
+      "address": "Flat 7, Askari Tower 2",
+      "streetAddress": "Main Boulevard, opposite Gulberg Galleria",
+      "notes": ""
+    },
+    "paymentMethod": "ONLINE",
+    "paymentStatus": "PAID",
+    "paymentRef": "DEMO-SEED-2",
+    "paidAt": {
+      "$date": "2026-11-27T09:45:19.911Z"
+    },
+    "status": "DELIVERED",
+    "statusHistory": [
+      {
+        "status": "RECEIVED",
+        "at": {
+          "$date": "2026-11-27T08:57:19.911Z"
+        }
+      },
+      {
+        "status": "PREPARING",
+        "at": {
+          "$date": "2026-11-27T09:01:19.911Z"
+        }
+      },
+      {
+        "status": "OUT_FOR_DELIVERY",
+        "at": {
+          "$date": "2026-11-27T09:19:19.911Z"
+        }
+      },
+      {
+        "status": "DELIVERED",
+        "at": {
+          "$date": "2026-11-27T09:45:19.911Z"
+        }
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-11-27T08:57:19.911Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T08:57:19.911Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28880df6ad033835e20"
+    },
+    "orderNumber": "CG-1003",
+    "user": {
+      "$oid": "6b0ff28680df6ad033835def"
+    },
+    "items": [
+      {
+        "menuItem": {
+          "$oid": "6b0ff28780df6ad033835e1d"
+        },
+        "name": "Zinger Combo Deal",
+        "price": 899,
+        "quantity": 2
+      }
+    ],
+    "subtotal": 1798,
+    "deliveryCharge": 150,
+    "total": 1948,
+    "customer": {
+      "name": "Ahmed Khan",
+      "phone": "03001234567",
+      "altPhone": "",
+      "address": "House 45-B, Block C, Johar Town",
+      "streetAddress": "Street 12, near Emporium Mall",
+      "notes": ""
+    },
+    "paymentMethod": "COD",
+    "paymentStatus": "PENDING",
+    "paymentRef": "",
+    "paidAt": null,
+    "status": "CANCELLED",
+    "statusHistory": [
+      {
+        "status": "RECEIVED",
+        "at": {
+          "$date": "2026-11-28T05:27:20.235Z"
+        }
+      },
+      {
+        "status": "CANCELLED",
+        "at": {
+          "$date": "2026-11-28T05:33:20.235Z"
+        }
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-11-28T05:27:20.235Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-28T05:27:20.235Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28880df6ad033835e21"
+    },
+    "orderNumber": "CG-1004",
+    "user": {
+      "$oid": "6b0ff28680df6ad033835df1"
+    },
+    "items": [
+      {
+        "menuItem": {
+          "$oid": "6b0ff28780df6ad033835e05"
+        },
+        "name": "Chicken Tikka (Leg Piece)",
+        "price": 520,
+        "quantity": 2
+      },
+      {
+        "menuItem": {
+          "$oid": "6b0ff28780df6ad033835e06"
+        },
+        "name": "Seekh Kebab (4 pcs)",
+        "price": 780,
+        "quantity": 1
+      },
+      {
+        "menuItem": {
+          "$oid": "6b0ff28780df6ad033835df8"
+        },
+        "name": "Doodh Patti",
+        "price": 150,
+        "quantity": 2
+      }
+    ],
+    "subtotal": 2120,
+    "deliveryCharge": 0,
+    "total": 2120,
+    "customer": {
+      "name": "Bilal Hussain",
+      "phone": "03331234567",
+      "altPhone": "",
+      "address": "House 210, Sector B, Bahria Town",
+      "streetAddress": "Jasmine Block, near Grand Mosque",
+      "notes": "Call when outside, the bell is broken"
+    },
+    "paymentMethod": "COD",
+    "paymentStatus": "PAID",
+    "paymentRef": "",
+    "paidAt": {
+      "$date": "2026-11-29T10:15:20.412Z"
+    },
+    "status": "DELIVERED",
+    "statusHistory": [
+      {
+        "status": "RECEIVED",
+        "at": {
+          "$date": "2026-11-29T09:27:20.412Z"
+        }
+      },
+      {
+        "status": "PREPARING",
+        "at": {
+          "$date": "2026-11-29T09:31:20.412Z"
+        }
+      },
+      {
+        "status": "OUT_FOR_DELIVERY",
+        "at": {
+          "$date": "2026-11-29T09:49:20.412Z"
+        }
+      },
+      {
+        "status": "DELIVERED",
+        "at": {
+          "$date": "2026-11-29T10:15:20.412Z"
+        }
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-11-29T09:27:20.412Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-29T09:27:20.412Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28880df6ad033835e22"
+    },
+    "orderNumber": "CG-1005",
+    "user": {
+      "$oid": "6b0ff28680df6ad033835def"
+    },
+    "items": [
+      {
+        "menuItem": {
+          "$oid": "6b0ff28780df6ad033835e13"
+        },
+        "name": "Malai Boti Roll",
+        "price": 480,
+        "quantity": 3
+      },
+      {
+        "menuItem": {
+          "$oid": "6b0ff28780df6ad033835e18"
+        },
+        "name": "Loaded Masala Fries",
+        "price": 520,
+        "quantity": 1
+      },
+      {
+        "menuItem": {
+          "$oid": "6b0ff28780df6ad033835dff"
+        },
+        "name": "Soft Drink (345 ml)",
+        "price": 120,
+        "quantity": 3
+      }
+    ],
+    "subtotal": 2320,
+    "deliveryCharge": 0,
+    "total": 2320,
+    "customer": {
+      "name": "Ahmed Khan",
+      "phone": "03001234567",
+      "altPhone": "",
+      "address": "House 45-B, Block C, Johar Town",
+      "streetAddress": "Street 12, near Emporium Mall",
+      "notes": ""
+    },
+    "paymentMethod": "ONLINE",
+    "paymentStatus": "PAID",
+    "paymentRef": "DEMO-SEED-5",
+    "paidAt": {
+      "$date": "2026-11-30T07:15:20.661Z"
+    },
+    "status": "DELIVERED",
+    "statusHistory": [
+      {
+        "status": "RECEIVED",
+        "at": {
+          "$date": "2026-11-30T06:27:20.661Z"
+        }
+      },
+      {
+        "status": "PREPARING",
+        "at": {
+          "$date": "2026-11-30T06:31:20.661Z"
+        }
+      },
+      {
+        "status": "OUT_FOR_DELIVERY",
+        "at": {
+          "$date": "2026-11-30T06:49:20.661Z"
+        }
+      },
+      {
+        "status": "DELIVERED",
+        "at": {
+          "$date": "2026-11-30T07:15:20.661Z"
+        }
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-11-30T06:27:20.661Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-30T06:27:20.661Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28880df6ad033835e23"
+    },
+    "orderNumber": "CG-1006",
+    "user": {
+      "$oid": "6b0ff28680df6ad033835df0"
+    },
+    "items": [
+      {
+        "menuItem": {
+          "$oid": "6b0ff28780df6ad033835e0d"
+        },
+        "name": "Chicken Karahi (Half)",
+        "price": 1450,
+        "quantity": 1
+      },
+      {
+        "menuItem": {
+          "$oid": "6b0ff28780df6ad033835e12"
+        },
+        "name": "Chicken Biryani",
+        "price": 480,
+        "quantity": 2
+      },
+      {
+        "menuItem": {
+          "$oid": "6b0ff28780df6ad033835df9"
+        },
+        "name": "Kashmiri Chai",
+        "price": 280,
+        "quantity": 2
+      }
+    ],
+    "subtotal": 2970,
+    "deliveryCharge": 0,
+    "total": 2970,
+    "customer": {
+      "name": "Ayesha Malik",
+      "phone": "03211234567",
+      "altPhone": "",
+      "address": "Flat 7, Askari Tower 2",
+      "streetAddress": "Main Boulevard, opposite Gulberg Galleria",
+      "notes": "Less spicy please"
+    },
+    "paymentMethod": "COD",
+    "paymentStatus": "PENDING",
+    "paymentRef": "",
+    "paidAt": null,
+    "status": "OUT_FOR_DELIVERY",
+    "statusHistory": [
+      {
+        "status": "RECEIVED",
+        "at": {
+          "$date": "2026-12-02T09:17:20.912Z"
+        }
+      },
+      {
+        "status": "PREPARING",
+        "at": {
+          "$date": "2026-12-02T09:21:20.912Z"
+        }
+      },
+      {
+        "status": "OUT_FOR_DELIVERY",
+        "at": {
+          "$date": "2026-12-02T09:39:20.912Z"
+        }
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-12-02T09:17:20.912Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T09:17:20.912Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28980df6ad033835e24"
+    },
+    "orderNumber": "CG-1007",
+    "user": {
+      "$oid": "6b0ff28680df6ad033835df1"
+    },
+    "items": [
+      {
+        "menuItem": {
+          "$oid": "6b0ff28780df6ad033835e15"
+        },
+        "name": "Zinger Burger",
+        "price": 650,
+        "quantity": 2
+      },
+      {
+        "menuItem": {
+          "$oid": "6b0ff28780df6ad033835e19"
+        },
+        "name": "Fries (Regular)",
+        "price": 280,
+        "quantity": 1
+      },
+      {
+        "menuItem": {
+          "$oid": "6b0ff28780df6ad033835dfd"
+        },
+        "name": "Lemon Iced Tea",
+        "price": 320,
+        "quantity": 2
+      }
+    ],
+    "subtotal": 2220,
+    "deliveryCharge": 0,
+    "total": 2220,
+    "customer": {
+      "name": "Bilal Hussain",
+      "phone": "03331234567",
+      "altPhone": "",
+      "address": "House 210, Sector B, Bahria Town",
+      "streetAddress": "Jasmine Block, near Grand Mosque",
+      "notes": ""
+    },
+    "paymentMethod": "ONLINE",
+    "paymentStatus": "PAID",
+    "paymentRef": "DEMO-SEED-7",
+    "paidAt": {
+      "$date": "2026-12-02T09:56:21.090Z"
+    },
+    "status": "PREPARING",
+    "statusHistory": [
+      {
+        "status": "RECEIVED",
+        "at": {
+          "$date": "2026-12-02T09:52:21.090Z"
+        }
+      },
+      {
+        "status": "PREPARING",
+        "at": {
+          "$date": "2026-12-02T09:56:21.090Z"
+        }
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-12-02T09:52:21.090Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T09:52:21.090Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28980df6ad033835e25"
+    },
+    "orderNumber": "CG-1008",
+    "user": {
+      "$oid": "6b0ff28680df6ad033835def"
+    },
+    "items": [
+      {
+        "menuItem": {
+          "$oid": "6b0ff28780df6ad033835e1b"
+        },
+        "name": "Chai + 2 Paratha Breakfast Deal",
+        "price": 499,
+        "quantity": 1
+      },
+      {
+        "menuItem": {
+          "$oid": "6b0ff28780df6ad033835df8"
+        },
+        "name": "Doodh Patti",
+        "price": 150,
+        "quantity": 1
+      },
+      {
+        "menuItem": {
+          "$oid": "6b0ff28780df6ad033835e04"
+        },
+        "name": "Aloo Samosa (2 pcs)",
+        "price": 120,
+        "quantity": 2
+      }
+    ],
+    "subtotal": 889,
+    "deliveryCharge": 150,
+    "total": 1039,
+    "customer": {
+      "name": "Ahmed Khan",
+      "phone": "03001234567",
+      "altPhone": "",
+      "address": "House 45-B, Block C, Johar Town",
+      "streetAddress": "Street 12, near Emporium Mall",
+      "notes": "Extra hot chai please"
+    },
+    "paymentMethod": "COD",
+    "paymentStatus": "PENDING",
+    "paymentRef": "",
+    "paidAt": null,
+    "status": "RECEIVED",
+    "statusHistory": [
+      {
+        "status": "RECEIVED",
+        "at": {
+          "$date": "2026-12-02T10:19:21.276Z"
+        }
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-12-02T10:19:21.276Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:19:21.276Z"
+    },
+    "__v": 0
+  }
+]

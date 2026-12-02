@@ -1,0 +1,22 @@
+[
+  {
+    "_id": {
+      "$oid": "6b0ff28580df6ad033835ded"
+    },
+    "key": "main",
+    "restaurantName": "Chai & Grill",
+    "phone": "03001112233",
+    "whatsappNumber": "923001112233",
+    "deliveryCharge": 150,
+    "freeDeliveryAbove": 2000,
+    "isOpen": true,
+    "openingHours": "Every day, 7:00 AM – 2:00 AM",
+    "createdAt": {
+      "$date": "2026-12-02T10:27:17.375Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:30:15.625Z"
+    },
+    "__v": 0
+  }
+]

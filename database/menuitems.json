@@ -1,0 +1,972 @@
+[
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835df8"
+    },
+    "name": "Doodh Patti",
+    "slug": "doodh-patti",
+    "description": "Strong tea leaves boiled in full-cream milk until rich and caramel-brown — the dhaba classic.",
+    "price": 150,
+    "image": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df2"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": true,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.396Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.396Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835df9"
+    },
+    "name": "Kashmiri Chai",
+    "slug": "kashmiri-chai",
+    "description": "Slow-brewed pink tea with green cardamom, finished with crushed pistachio and almonds.",
+    "price": 280,
+    "image": "https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df2"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": true,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.398Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.398Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835dfa"
+    },
+    "name": "Green Tea (Kahwa)",
+    "slug": "green-tea-kahwa",
+    "description": "Light kahwa with fresh mint, green cardamom and a squeeze of lemon. Perfect after BBQ.",
+    "price": 150,
+    "image": "https://images.unsplash.com/photo-1627435601361-ec25f5b1d0e5?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df2"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.399Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.399Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835dfb"
+    },
+    "name": "Mint Margarita",
+    "slug": "mint-margarita",
+    "description": "Fresh mint, lemon and soda blended with crushed ice. Ice-cold and zesty.",
+    "price": 350,
+    "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df2"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.399Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.399Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835dfc"
+    },
+    "name": "Fresh Lime Soda",
+    "slug": "fresh-lime-soda",
+    "description": "Freshly squeezed lime with chilled soda — sweet, salted or mixed.",
+    "price": 220,
+    "image": "https://images.unsplash.com/photo-1546171753-97d7676e4602?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df2"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.399Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.399Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835dfd"
+    },
+    "name": "Lemon Iced Tea",
+    "slug": "lemon-iced-tea",
+    "description": "House-brewed black tea over ice with lemon and a hint of mint.",
+    "price": 320,
+    "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df2"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.399Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.399Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835dfe"
+    },
+    "name": "Chocolate Shake",
+    "slug": "chocolate-shake",
+    "description": "Thick chocolate shake with whipped cream and chocolate drizzle.",
+    "price": 480,
+    "image": "https://images.unsplash.com/photo-1553787499-6f9133860278?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df2"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.399Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.399Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835dff"
+    },
+    "name": "Soft Drink (345 ml)",
+    "slug": "soft-drink-345-ml",
+    "description": "Chilled can of your favourite fizzy drink.",
+    "price": 120,
+    "image": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df2"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.399Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.399Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835e00"
+    },
+    "name": "Aloo Paratha",
+    "slug": "aloo-paratha",
+    "description": "Crisp desi-ghee paratha stuffed with spiced potato, served with yoghurt and achar.",
+    "price": 220,
+    "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df3"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": true,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.400Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.400Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835e01"
+    },
+    "name": "Halwa Puri",
+    "slug": "halwa-puri",
+    "description": "Two puffed puris with suji halwa, aloo bhujia and chana masala. Weekend breakfast sorted.",
+    "price": 450,
+    "image": "https://images.unsplash.com/photo-1567337710282-00832b415979?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df3"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.400Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.400Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835e02"
+    },
+    "name": "Cheese Omelette with Paratha",
+    "slug": "cheese-omelette-with-paratha",
+    "description": "Fluffy three-egg desi omelette with onion, tomato, green chilli and melted cheese, plus a paratha.",
+    "price": 390,
+    "image": "https://images.unsplash.com/photo-1510693206972-df098062cb71?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df3"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.401Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.401Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835e03"
+    },
+    "name": "Anda Toast",
+    "slug": "anda-toast",
+    "description": "Sunny-side-up egg on buttered toast with a sprinkle of chaat masala.",
+    "price": 250,
+    "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df3"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.401Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.401Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835e04"
+    },
+    "name": "Aloo Samosa (2 pcs)",
+    "slug": "aloo-samosa-2-pcs",
+    "description": "Crispy pastry filled with spiced potato and peas, served with imli chutney.",
+    "price": 120,
+    "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df3"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.401Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.401Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835e05"
+    },
+    "name": "Chicken Tikka (Leg Piece)",
+    "slug": "chicken-tikka-leg-piece",
+    "description": "Bone-in leg piece marinated overnight in yoghurt and tikka masala, roasted over coal.",
+    "price": 520,
+    "image": "https://images.unsplash.com/photo-1626074353765-517a681e40be?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df4"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": true,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.401Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.401Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835e06"
+    },
+    "name": "Seekh Kebab (4 pcs)",
+    "slug": "seekh-kebab-4-pcs",
+    "description": "Hand-minced beef with green chilli, ginger and fresh coriander, char-grilled on skewers.",
+    "price": 780,
+    "image": "https://images.unsplash.com/photo-1603360946369-dc9bb6258143?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df4"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": true,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.402Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.402Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835e07"
+    },
+    "name": "Chicken Malai Boti (10 pcs)",
+    "slug": "chicken-malai-boti-10-pcs",
+    "description": "Boneless chicken in a creamy cheese and cardamom marinade, grilled soft and smoky.",
+    "price": 890,
+    "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df4"
+    },
+    "isAvailable": true,
+    "stock": 40,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": true,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.402Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.402Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835e08"
+    },
+    "name": "Chicken Tikka Boti (10 pcs)",
+    "slug": "chicken-tikka-boti-10-pcs",
+    "description": "Boneless chicken cubes in red tikka masala, grilled on skewers over live coal.",
+    "price": 850,
+    "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df4"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.402Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.402Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835e09"
+    },
+    "name": "Chicken Shashlik Skewers (4 pcs)",
+    "slug": "chicken-shashlik-skewers-4-pcs",
+    "description": "Chicken, capsicum and onion skewers glazed with a tangy shashlik sauce.",
+    "price": 950,
+    "image": "https://images.unsplash.com/photo-1628294895950-9805252327bc?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df4"
+    },
+    "isAvailable": true,
+    "stock": 0,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.402Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.402Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835e0a"
+    },
+    "name": "Mutton Chops (4 pcs)",
+    "slug": "mutton-chops-4-pcs",
+    "description": "Tender mutton chops marinated in raw papaya and spices, grilled until smoky.",
+    "price": 1850,
+    "image": "https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df4"
+    },
+    "isAvailable": true,
+    "stock": 8,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.402Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.402Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835e0b"
+    },
+    "name": "BBQ Hot Wings (6 pcs)",
+    "slug": "bbq-hot-wings-6-pcs",
+    "description": "Spicy grilled chicken wings tossed in our smoky house BBQ glaze, with garlic dip.",
+    "price": 690,
+    "image": "https://images.unsplash.com/photo-1567620832903-9fc6debc209f?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df4"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.403Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.403Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835e0c"
+    },
+    "name": "Tandoori Chicken (Full)",
+    "slug": "tandoori-chicken-full",
+    "description": "Whole chicken in tandoori masala, roasted on coal and served with naan and mint raita.",
+    "price": 1650,
+    "image": "https://images.unsplash.com/photo-1617692855027-33b14f061079?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df4"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.403Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.403Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835e0d"
+    },
+    "name": "Chicken Karahi (Half)",
+    "slug": "chicken-karahi-half",
+    "description": "Fresh chicken cooked in a wok with tomatoes, ginger, green chilli and black pepper. Serves 2.",
+    "price": 1450,
+    "image": "https://images.unsplash.com/photo-1596797038530-2c107229654b?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df5"
+    },
+    "isAvailable": true,
+    "stock": 20,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": true,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.403Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.403Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835e0e"
+    },
+    "name": "Chicken Karahi (Full)",
+    "slug": "chicken-karahi-full",
+    "description": "Our signature tomato-and-ginger karahi, made to order for the whole table. Serves 4.",
+    "price": 2650,
+    "image": "https://images.unsplash.com/photo-1505253758473-96b7015fcd40?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df5"
+    },
+    "isAvailable": true,
+    "stock": 12,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.403Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.403Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835e0f"
+    },
+    "name": "Mutton Karahi (Half)",
+    "slug": "mutton-karahi-half",
+    "description": "Tender mutton cooked in desi ghee with tomatoes and spices. Served on weekends only.",
+    "price": 2700,
+    "image": "https://images.unsplash.com/photo-1631292784640-2b24be784d5d?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df5"
+    },
+    "isAvailable": false,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.403Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.403Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835e10"
+    },
+    "name": "Chicken Makhni Handi (Half)",
+    "slug": "chicken-makhni-handi-half",
+    "description": "Boneless chicken in a buttery tomato and cream gravy, slow-cooked in a clay handi.",
+    "price": 1550,
+    "image": "https://images.unsplash.com/photo-1606471191009-63994c53433b?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df5"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.404Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.404Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835e11"
+    },
+    "name": "Chicken White Handi (Half)",
+    "slug": "chicken-white-handi-half",
+    "description": "Mild and creamy boneless chicken handi with yoghurt, cream and white pepper.",
+    "price": 1600,
+    "image": "https://images.unsplash.com/photo-1574653853027-5382a3d23a15?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df5"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.404Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.404Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835e12"
+    },
+    "name": "Chicken Biryani",
+    "slug": "chicken-biryani",
+    "description": "Fragrant basmati layered with spicy chicken masala, served with raita and salad.",
+    "price": 480,
+    "image": "https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df5"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": true,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.404Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.404Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835e13"
+    },
+    "name": "Malai Boti Roll",
+    "slug": "malai-boti-roll",
+    "description": "Creamy malai boti, onions and mint chutney wrapped in a flaky paratha.",
+    "price": 480,
+    "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df6"
+    },
+    "isAvailable": true,
+    "stock": 30,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": true,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.404Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.404Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835e14"
+    },
+    "name": "Chicken Shawarma Roll",
+    "slug": "chicken-shawarma-roll",
+    "description": "Grilled chicken, garlic sauce, pickles and fries rolled in soft pita bread.",
+    "price": 420,
+    "image": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df6"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.404Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.404Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835e15"
+    },
+    "name": "Zinger Burger",
+    "slug": "zinger-burger",
+    "description": "Crispy spicy fried chicken fillet with lettuce and our signature mayo in a toasted bun.",
+    "price": 650,
+    "image": "https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df6"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": true,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.404Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.404Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835e16"
+    },
+    "name": "Classic Beef Burger",
+    "slug": "classic-beef-burger",
+    "description": "Flame-grilled beef patty, cheddar, lettuce, tomato and house sauce.",
+    "price": 790,
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df6"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.405Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.405Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835e17"
+    },
+    "name": "Double Smash Burger",
+    "slug": "double-smash-burger",
+    "description": "Two smashed beef patties, double cheese, caramelised onions and pickles.",
+    "price": 1090,
+    "image": "https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df6"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.405Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.405Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835e18"
+    },
+    "name": "Loaded Masala Fries",
+    "slug": "loaded-masala-fries",
+    "description": "Crispy fries tossed in chaat masala, topped with cheese sauce and herbs.",
+    "price": 520,
+    "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df6"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.405Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.405Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835e19"
+    },
+    "name": "Fries (Regular)",
+    "slug": "fries-regular",
+    "description": "Golden, crispy and lightly salted.",
+    "price": 280,
+    "image": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df6"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.405Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.405Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835e1a"
+    },
+    "name": "Family BBQ Deal",
+    "slug": "family-bbq-deal",
+    "description": "A full BBQ spread for 4–5 people, straight off the coals.",
+    "price": 3999,
+    "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df7"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": true,
+    "dealIncludes": [
+      "4 × Chicken Tikka (Leg Piece)",
+      "8 × Seekh Kebab",
+      "10 × Chicken Malai Boti",
+      "6 × Roghni Naan",
+      "Mint raita & fresh salad",
+      "1.5 L Soft Drink"
+    ],
+    "isPopular": true,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.405Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.405Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835e1b"
+    },
+    "name": "Chai + 2 Paratha Breakfast Deal",
+    "slug": "chai-2-paratha-breakfast-deal",
+    "description": "The perfect desi breakfast for one — served 7 AM to 12 PM.",
+    "price": 499,
+    "image": "https://images.unsplash.com/photo-1619581073186-5b4ae1b0caad?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df7"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": true,
+    "dealIncludes": [
+      "1 × Doodh Patti",
+      "2 × Aloo Paratha",
+      "Fresh yoghurt & achar"
+    ],
+    "isPopular": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.406Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.406Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835e1c"
+    },
+    "name": "Karahi Feast for 4",
+    "slug": "karahi-feast-for-4",
+    "description": "Our full chicken karahi with fresh naan and sides for the whole family.",
+    "price": 3299,
+    "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df7"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": true,
+    "dealIncludes": [
+      "1 × Chicken Karahi (Full)",
+      "4 × Roghni Naan",
+      "Raita & salad",
+      "1.5 L Soft Drink"
+    ],
+    "isPopular": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.406Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.406Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0ff28780df6ad033835e1d"
+    },
+    "name": "Zinger Combo Deal",
+    "slug": "zinger-combo-deal",
+    "description": "Burger, fries and a cold drink — save Rs 151.",
+    "price": 899,
+    "image": "https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b0ff28780df6ad033835df7"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": true,
+    "dealIncludes": [
+      "1 × Zinger Burger",
+      "1 × Fries (Regular)",
+      "1 × Soft Drink (345 ml)"
+    ],
+    "isPopular": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T10:27:19.406Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:19.406Z"
+    }
+  }
+]

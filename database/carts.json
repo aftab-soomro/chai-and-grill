@@ -1,0 +1,28 @@
+[
+  {
+    "_id": {
+      "$oid": "6b0ff28980df6ad033835e26"
+    },
+    "user": {
+      "$oid": "6b0ff28680df6ad033835def"
+    },
+    "items": [
+      {
+        "menuItem": {
+          "$oid": "6b0ff28780df6ad033835e06"
+        },
+        "quantity": 1
+      },
+      {
+        "menuItem": {
+          "$oid": "6b0ff28780df6ad033835df9"
+        },
+        "quantity": 2
+      }
+    ],
+    "updatedAt": {
+      "$date": "2026-12-02T10:27:21.717Z"
+    },
+    "__v": 0
+  }
+]
