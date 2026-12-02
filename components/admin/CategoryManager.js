@@ -141,7 +141,7 @@ export default function CategoryManager({ initialCategories }) {
                     <span className="grid h-9 w-9 place-items-center rounded-xl bg-cream-200 text-sm font-bold text-chai-700" title="Tab order">
                       {category.sortOrder}
                     </span>
-                    <div className="min-w-0 flex-1">
+                    <div className="min-w-40 flex-1">
                       <p className="font-bold text-chai-900">{category.name}</p>
                       <p className="text-xs text-chai-500">/{category.slug} · {category.itemCount} item{category.itemCount === 1 ? "" : "s"}</p>
                     </div>

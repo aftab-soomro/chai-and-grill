@@ -91,7 +91,7 @@ export default async function HomePage() {
         </div>
       </Spotlight>
 
-      <div className="relative z-10 -mt-3">
+      <div className="relative z-10 -mt-3 overflow-x-clip">
         <Marquee items={["Pizza", "Kadak Chai", "BBQ & Grill", "Karahi & Handi", "Rolls & Burgers", "Veggie Special", "We Serve Passion"]} />
       </div>
 
