@@ -69,7 +69,7 @@ export default function MenuBrowser({ categories, initialItems, initialCategory,
       {/* Sticky filter bar */}
       <div className="sticky top-16 z-30 -mx-4 border-b border-chai-100 bg-cream-100/95 px-4 py-3 backdrop-blur-md sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8">
         <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
-          <div className="relative lg:order-2 lg:w-80">
+          <div className="relative lg:order-2 lg:w-72 lg:shrink-0">
             <label htmlFor="menu-search" className="sr-only">Search the menu</label>
             <SearchIcon className="pointer-events-none absolute top-1/2 left-4 h-5 w-5 -translate-y-1/2 text-chai-400" />
             <input
@@ -93,7 +93,7 @@ export default function MenuBrowser({ categories, initialItems, initialCategory,
             )}
           </div>
 
-          <nav aria-label="Menu categories" className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-1 lg:order-1 lg:pb-0">
+          <nav aria-label="Menu categories" className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-1 lg:order-1 lg:flex-wrap lg:overflow-visible lg:pb-0">
             {[{ slug: "", name: "All" }, ...categories].map((c) => {
               const active = category === c.slug;
               return (

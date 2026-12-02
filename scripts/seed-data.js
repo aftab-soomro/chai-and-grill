@@ -17,7 +17,7 @@ export const SETTINGS = {
 export const USERS = [
   {
     key: "admin",
-    name: "Chai & Grill Admin",
+    name: "Admin",
     email: "admin@chaiandgrill.pk",
     phone: "03001110000",
     password: "Admin@123",

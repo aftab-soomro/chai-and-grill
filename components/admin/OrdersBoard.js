@@ -201,8 +201,8 @@ function OrderCard({ order, isNew, busy, disabled, onAdvance, onCancel, onSeen }
       }`}
     >
       <div className="flex items-start justify-between gap-2">
-        <div>
-          <p className="flex items-center gap-2 font-extrabold text-chai-900">
+        <div className="min-w-0">
+          <p className="flex flex-wrap items-center gap-x-2 gap-y-1 font-extrabold whitespace-nowrap text-chai-900">
             {order.orderNumber}
             {isNew && <span className="rounded-full bg-grill-600 px-2 py-0.5 text-[10px] font-bold tracking-wide text-white uppercase">New</span>}
           </p>
@@ -210,7 +210,7 @@ function OrderCard({ order, isNew, busy, disabled, onAdvance, onCancel, onSeen }
             {formatTime(order.createdAt)} · {timeAgo(order.createdAt)}
           </p>
         </div>
-        <p className="font-extrabold text-chai-900">{formatPrice(order.total)}</p>
+        <p className="shrink-0 font-extrabold whitespace-nowrap text-chai-900">{formatPrice(order.total)}</p>
       </div>
 
       <ul className="mt-3 space-y-0.5 text-sm text-chai-800">

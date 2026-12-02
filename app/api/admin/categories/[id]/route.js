@@ -33,7 +33,7 @@ export async function PATCH(request, { params }) {
 
     const updates = { ...data };
     if (data.name) updates.slug = await uniqueSlug(Category, data.name, categoryId);
-    const category = await Category.findByIdAndUpdate(categoryId, { $set: updates }, { new: true, runValidators: true }).lean();
+    const category = await Category.findByIdAndUpdate(categoryId, { $set: updates }, { returnDocument: "after", runValidators: true }).lean();
     if (!category) return fail("Category not found.", 404);
     const itemCount = await MenuItem.countDocuments({ category: category._id });
     return ok({ category: { ...serializeCategory(category), itemCount } });

@@ -12,7 +12,7 @@ export default async function AdminLayout({ children }) {
   const admin = await requireAdmin({ redirectTo: "/admin" });
 
   return (
-    <main id="main" className="container-page py-6 sm:py-10">
+    <main id="main" className="mx-auto w-full max-w-[90rem] px-4 py-6 sm:px-6 sm:py-10 lg:px-8">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
           <p className="eyebrow">Kitchen &amp; admin</p>

@@ -24,7 +24,7 @@ export async function PATCH(request) {
     const settings = await Settings.findOneAndUpdate(
       { key: "main" },
       { $set: data },
-      { new: true, upsert: true, runValidators: true, setDefaultsOnInsert: true }
+      { returnDocument: "after", upsert: true, runValidators: true, setDefaultsOnInsert: true }
     ).lean();
     return ok({ settings: serializeSettings(settings) });
   } catch (error) {

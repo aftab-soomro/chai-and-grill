@@ -25,7 +25,7 @@ export async function PATCH(request, { params }) {
     if (data.name) updates.slug = await uniqueSlug(MenuItem, data.name, itemId);
     if (data.isDeal === false) updates.dealIncludes = [];
 
-    const item = await MenuItem.findByIdAndUpdate(itemId, { $set: updates }, { new: true, runValidators: true })
+    const item = await MenuItem.findByIdAndUpdate(itemId, { $set: updates }, { returnDocument: "after", runValidators: true })
       .populate("category", "name slug sortOrder")
       .lean();
     if (!item) return fail("Menu item not found.", 404);
