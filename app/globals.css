@@ -69,6 +69,13 @@
   --animate-bump: bump 0.5s cubic-bezier(0.3, 1.6, 0.5, 1);
   --animate-gradient-pan: gradient-pan 5s linear infinite;
   --animate-spin-slow: spin 18s linear infinite;
+  --animate-grow-x: grow-x 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+
+  @keyframes grow-x {
+    from {
+      transform: scaleX(0);
+    }
+  }
 
   @keyframes float {
     0%,

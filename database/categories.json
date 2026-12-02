@@ -1,92 +1,137 @@
 [
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835df2"
+      "$oid": "6b100354eba59ddb6bc9535f"
+    },
+    "name": "Pizza",
+    "slug": "pizza",
+    "sortOrder": 0,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T11:39:00.055Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T11:39:00.055Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b100354eba59ddb6bc95360"
     },
     "name": "Chai & Drinks",
     "slug": "chai-and-drinks",
     "sortOrder": 1,
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.164Z"
+      "$date": "2026-12-02T11:39:00.055Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.164Z"
+      "$date": "2026-12-02T11:39:00.055Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835df3"
+      "$oid": "6b100354eba59ddb6bc95361"
     },
     "name": "Paratha & Breakfast",
     "slug": "paratha-and-breakfast",
     "sortOrder": 2,
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.165Z"
+      "$date": "2026-12-02T11:39:00.056Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.165Z"
+      "$date": "2026-12-02T11:39:00.056Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835df4"
+      "$oid": "6b100354eba59ddb6bc95362"
     },
     "name": "BBQ & Grill",
     "slug": "bbq-and-grill",
     "sortOrder": 3,
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.166Z"
+      "$date": "2026-12-02T11:39:00.056Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.166Z"
+      "$date": "2026-12-02T11:39:00.056Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835df5"
+      "$oid": "6b100354eba59ddb6bc95363"
     },
     "name": "Karahi & Handi",
     "slug": "karahi-and-handi",
     "sortOrder": 4,
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.166Z"
+      "$date": "2026-12-02T11:39:00.056Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.166Z"
+      "$date": "2026-12-02T11:39:00.056Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835df6"
+      "$oid": "6b100354eba59ddb6bc95364"
     },
     "name": "Rolls & Burgers",
     "slug": "rolls-and-burgers",
     "sortOrder": 5,
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.166Z"
+      "$date": "2026-12-02T11:39:00.057Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.166Z"
+      "$date": "2026-12-02T11:39:00.057Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835df7"
+      "$oid": "6b100354eba59ddb6bc95365"
     },
     "name": "Deals",
     "slug": "deals",
     "sortOrder": 6,
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.166Z"
+      "$date": "2026-12-02T11:39:00.057Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.166Z"
+      "$date": "2026-12-02T11:39:00.057Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b100354eba59ddb6bc95366"
+    },
+    "name": "Veggie Special",
+    "slug": "veggie-special",
+    "sortOrder": 7,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T11:39:00.058Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T11:39:00.058Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b100354eba59ddb6bc95367"
+    },
+    "name": "Extras",
+    "slug": "extras",
+    "sortOrder": 8,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T11:39:00.058Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T11:39:00.058Z"
     }
   }
 ]

@@ -1,7 +1,7 @@
 [
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835df8"
+      "$oid": "6b100354eba59ddb6bc95368"
     },
     "name": "Doodh Patti",
     "slug": "doodh-patti",
@@ -9,24 +9,25 @@
     "price": 150,
     "image": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df2"
+      "$oid": "6b100354eba59ddb6bc95360"
     },
     "isAvailable": true,
     "stock": null,
     "isDeal": false,
     "dealIncludes": [],
     "isPopular": true,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.396Z"
+      "$date": "2026-12-02T11:39:00.349Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.396Z"
+      "$date": "2026-12-02T11:39:00.349Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835df9"
+      "$oid": "6b100354eba59ddb6bc95369"
     },
     "name": "Kashmiri Chai",
     "slug": "kashmiri-chai",
@@ -34,24 +35,25 @@
     "price": 280,
     "image": "https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df2"
+      "$oid": "6b100354eba59ddb6bc95360"
     },
     "isAvailable": true,
     "stock": null,
     "isDeal": false,
     "dealIncludes": [],
     "isPopular": true,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.398Z"
+      "$date": "2026-12-02T11:39:00.350Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.398Z"
+      "$date": "2026-12-02T11:39:00.350Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835dfa"
+      "$oid": "6b100354eba59ddb6bc9536a"
     },
     "name": "Green Tea (Kahwa)",
     "slug": "green-tea-kahwa",
@@ -59,24 +61,25 @@
     "price": 150,
     "image": "https://images.unsplash.com/photo-1627435601361-ec25f5b1d0e5?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df2"
+      "$oid": "6b100354eba59ddb6bc95360"
     },
     "isAvailable": true,
     "stock": null,
     "isDeal": false,
     "dealIncludes": [],
     "isPopular": false,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.399Z"
+      "$date": "2026-12-02T11:39:00.350Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.399Z"
+      "$date": "2026-12-02T11:39:00.350Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835dfb"
+      "$oid": "6b100354eba59ddb6bc9536b"
     },
     "name": "Mint Margarita",
     "slug": "mint-margarita",
@@ -84,24 +87,25 @@
     "price": 350,
     "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df2"
+      "$oid": "6b100354eba59ddb6bc95360"
     },
     "isAvailable": true,
     "stock": null,
     "isDeal": false,
     "dealIncludes": [],
     "isPopular": false,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.399Z"
+      "$date": "2026-12-02T11:39:00.350Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.399Z"
+      "$date": "2026-12-02T11:39:00.350Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835dfc"
+      "$oid": "6b100354eba59ddb6bc9536c"
     },
     "name": "Fresh Lime Soda",
     "slug": "fresh-lime-soda",
@@ -109,24 +113,25 @@
     "price": 220,
     "image": "https://images.unsplash.com/photo-1546171753-97d7676e4602?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df2"
+      "$oid": "6b100354eba59ddb6bc95360"
     },
     "isAvailable": true,
     "stock": null,
     "isDeal": false,
     "dealIncludes": [],
     "isPopular": false,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.399Z"
+      "$date": "2026-12-02T11:39:00.350Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.399Z"
+      "$date": "2026-12-02T11:39:00.350Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835dfd"
+      "$oid": "6b100354eba59ddb6bc9536d"
     },
     "name": "Lemon Iced Tea",
     "slug": "lemon-iced-tea",
@@ -134,24 +139,25 @@
     "price": 320,
     "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df2"
+      "$oid": "6b100354eba59ddb6bc95360"
     },
     "isAvailable": true,
     "stock": null,
     "isDeal": false,
     "dealIncludes": [],
     "isPopular": false,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.399Z"
+      "$date": "2026-12-02T11:39:00.350Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.399Z"
+      "$date": "2026-12-02T11:39:00.350Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835dfe"
+      "$oid": "6b100354eba59ddb6bc9536e"
     },
     "name": "Chocolate Shake",
     "slug": "chocolate-shake",
@@ -159,24 +165,25 @@
     "price": 480,
     "image": "https://images.unsplash.com/photo-1553787499-6f9133860278?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df2"
+      "$oid": "6b100354eba59ddb6bc95360"
     },
     "isAvailable": true,
     "stock": null,
     "isDeal": false,
     "dealIncludes": [],
     "isPopular": false,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.399Z"
+      "$date": "2026-12-02T11:39:00.350Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.399Z"
+      "$date": "2026-12-02T11:39:00.350Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835dff"
+      "$oid": "6b100354eba59ddb6bc9536f"
     },
     "name": "Soft Drink (345 ml)",
     "slug": "soft-drink-345-ml",
@@ -184,24 +191,25 @@
     "price": 120,
     "image": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df2"
+      "$oid": "6b100354eba59ddb6bc95360"
     },
     "isAvailable": true,
     "stock": null,
     "isDeal": false,
     "dealIncludes": [],
     "isPopular": false,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.399Z"
+      "$date": "2026-12-02T11:39:00.350Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.399Z"
+      "$date": "2026-12-02T11:39:00.350Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835e00"
+      "$oid": "6b100354eba59ddb6bc95370"
     },
     "name": "Aloo Paratha",
     "slug": "aloo-paratha",
@@ -209,24 +217,25 @@
     "price": 220,
     "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df3"
+      "$oid": "6b100354eba59ddb6bc95361"
     },
     "isAvailable": true,
     "stock": null,
     "isDeal": false,
     "dealIncludes": [],
     "isPopular": true,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.400Z"
+      "$date": "2026-12-02T11:39:00.351Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.400Z"
+      "$date": "2026-12-02T11:39:00.351Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835e01"
+      "$oid": "6b100354eba59ddb6bc95371"
     },
     "name": "Halwa Puri",
     "slug": "halwa-puri",
@@ -234,24 +243,25 @@
     "price": 450,
     "image": "https://images.unsplash.com/photo-1567337710282-00832b415979?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df3"
+      "$oid": "6b100354eba59ddb6bc95361"
     },
     "isAvailable": true,
     "stock": null,
     "isDeal": false,
     "dealIncludes": [],
     "isPopular": false,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.400Z"
+      "$date": "2026-12-02T11:39:00.351Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.400Z"
+      "$date": "2026-12-02T11:39:00.351Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835e02"
+      "$oid": "6b100354eba59ddb6bc95372"
     },
     "name": "Cheese Omelette with Paratha",
     "slug": "cheese-omelette-with-paratha",
@@ -259,24 +269,25 @@
     "price": 390,
     "image": "https://images.unsplash.com/photo-1510693206972-df098062cb71?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df3"
+      "$oid": "6b100354eba59ddb6bc95361"
     },
     "isAvailable": true,
     "stock": null,
     "isDeal": false,
     "dealIncludes": [],
     "isPopular": false,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.401Z"
+      "$date": "2026-12-02T11:39:00.351Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.401Z"
+      "$date": "2026-12-02T11:39:00.351Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835e03"
+      "$oid": "6b100354eba59ddb6bc95373"
     },
     "name": "Anda Toast",
     "slug": "anda-toast",
@@ -284,24 +295,25 @@
     "price": 250,
     "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df3"
+      "$oid": "6b100354eba59ddb6bc95361"
     },
     "isAvailable": true,
     "stock": null,
     "isDeal": false,
     "dealIncludes": [],
     "isPopular": false,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.401Z"
+      "$date": "2026-12-02T11:39:00.351Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.401Z"
+      "$date": "2026-12-02T11:39:00.351Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835e04"
+      "$oid": "6b100354eba59ddb6bc95374"
     },
     "name": "Aloo Samosa (2 pcs)",
     "slug": "aloo-samosa-2-pcs",
@@ -309,24 +321,25 @@
     "price": 120,
     "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df3"
+      "$oid": "6b100354eba59ddb6bc95361"
     },
     "isAvailable": true,
     "stock": null,
     "isDeal": false,
     "dealIncludes": [],
     "isPopular": false,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.401Z"
+      "$date": "2026-12-02T11:39:00.351Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.401Z"
+      "$date": "2026-12-02T11:39:00.351Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835e05"
+      "$oid": "6b100354eba59ddb6bc95375"
     },
     "name": "Chicken Tikka (Leg Piece)",
     "slug": "chicken-tikka-leg-piece",
@@ -334,24 +347,25 @@
     "price": 520,
     "image": "https://images.unsplash.com/photo-1626074353765-517a681e40be?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df4"
+      "$oid": "6b100354eba59ddb6bc95362"
     },
     "isAvailable": true,
     "stock": null,
     "isDeal": false,
     "dealIncludes": [],
     "isPopular": true,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.401Z"
+      "$date": "2026-12-02T11:39:00.351Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.401Z"
+      "$date": "2026-12-02T11:39:00.351Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835e06"
+      "$oid": "6b100354eba59ddb6bc95376"
     },
     "name": "Seekh Kebab (4 pcs)",
     "slug": "seekh-kebab-4-pcs",
@@ -359,24 +373,25 @@
     "price": 780,
     "image": "https://images.unsplash.com/photo-1603360946369-dc9bb6258143?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df4"
+      "$oid": "6b100354eba59ddb6bc95362"
     },
     "isAvailable": true,
     "stock": null,
     "isDeal": false,
     "dealIncludes": [],
     "isPopular": true,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.402Z"
+      "$date": "2026-12-02T11:39:00.351Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.402Z"
+      "$date": "2026-12-02T11:39:00.351Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835e07"
+      "$oid": "6b100354eba59ddb6bc95377"
     },
     "name": "Chicken Malai Boti (10 pcs)",
     "slug": "chicken-malai-boti-10-pcs",
@@ -384,24 +399,25 @@
     "price": 890,
     "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df4"
+      "$oid": "6b100354eba59ddb6bc95362"
     },
     "isAvailable": true,
     "stock": 40,
     "isDeal": false,
     "dealIncludes": [],
     "isPopular": true,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.402Z"
+      "$date": "2026-12-02T11:39:00.351Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.402Z"
+      "$date": "2026-12-02T11:39:00.351Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835e08"
+      "$oid": "6b100354eba59ddb6bc95378"
     },
     "name": "Chicken Tikka Boti (10 pcs)",
     "slug": "chicken-tikka-boti-10-pcs",
@@ -409,24 +425,25 @@
     "price": 850,
     "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df4"
+      "$oid": "6b100354eba59ddb6bc95362"
     },
     "isAvailable": true,
     "stock": null,
     "isDeal": false,
     "dealIncludes": [],
     "isPopular": false,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.402Z"
+      "$date": "2026-12-02T11:39:00.351Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.402Z"
+      "$date": "2026-12-02T11:39:00.351Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835e09"
+      "$oid": "6b100354eba59ddb6bc95379"
     },
     "name": "Chicken Shashlik Skewers (4 pcs)",
     "slug": "chicken-shashlik-skewers-4-pcs",
@@ -434,24 +451,25 @@
     "price": 950,
     "image": "https://images.unsplash.com/photo-1628294895950-9805252327bc?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df4"
+      "$oid": "6b100354eba59ddb6bc95362"
     },
     "isAvailable": true,
     "stock": 0,
     "isDeal": false,
     "dealIncludes": [],
     "isPopular": false,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.402Z"
+      "$date": "2026-12-02T11:39:00.351Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.402Z"
+      "$date": "2026-12-02T11:39:00.351Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835e0a"
+      "$oid": "6b100354eba59ddb6bc9537a"
     },
     "name": "Mutton Chops (4 pcs)",
     "slug": "mutton-chops-4-pcs",
@@ -459,24 +477,25 @@
     "price": 1850,
     "image": "https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df4"
+      "$oid": "6b100354eba59ddb6bc95362"
     },
     "isAvailable": true,
     "stock": 8,
     "isDeal": false,
     "dealIncludes": [],
     "isPopular": false,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.402Z"
+      "$date": "2026-12-02T11:39:00.351Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.402Z"
+      "$date": "2026-12-02T11:39:00.351Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835e0b"
+      "$oid": "6b100354eba59ddb6bc9537b"
     },
     "name": "BBQ Hot Wings (6 pcs)",
     "slug": "bbq-hot-wings-6-pcs",
@@ -484,24 +503,25 @@
     "price": 690,
     "image": "https://images.unsplash.com/photo-1567620832903-9fc6debc209f?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df4"
+      "$oid": "6b100354eba59ddb6bc95362"
     },
     "isAvailable": true,
     "stock": null,
     "isDeal": false,
     "dealIncludes": [],
     "isPopular": false,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.403Z"
+      "$date": "2026-12-02T11:39:00.352Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.403Z"
+      "$date": "2026-12-02T11:39:00.352Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835e0c"
+      "$oid": "6b100354eba59ddb6bc9537c"
     },
     "name": "Tandoori Chicken (Full)",
     "slug": "tandoori-chicken-full",
@@ -509,24 +529,25 @@
     "price": 1650,
     "image": "https://images.unsplash.com/photo-1617692855027-33b14f061079?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df4"
+      "$oid": "6b100354eba59ddb6bc95362"
     },
     "isAvailable": true,
     "stock": null,
     "isDeal": false,
     "dealIncludes": [],
     "isPopular": false,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.403Z"
+      "$date": "2026-12-02T11:39:00.352Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.403Z"
+      "$date": "2026-12-02T11:39:00.352Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835e0d"
+      "$oid": "6b100354eba59ddb6bc9537d"
     },
     "name": "Chicken Karahi (Half)",
     "slug": "chicken-karahi-half",
@@ -534,24 +555,25 @@
     "price": 1450,
     "image": "https://images.unsplash.com/photo-1596797038530-2c107229654b?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df5"
+      "$oid": "6b100354eba59ddb6bc95363"
     },
     "isAvailable": true,
     "stock": 20,
     "isDeal": false,
     "dealIncludes": [],
     "isPopular": true,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.403Z"
+      "$date": "2026-12-02T11:39:00.352Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.403Z"
+      "$date": "2026-12-02T11:39:00.352Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835e0e"
+      "$oid": "6b100354eba59ddb6bc9537e"
     },
     "name": "Chicken Karahi (Full)",
     "slug": "chicken-karahi-full",
@@ -559,24 +581,25 @@
     "price": 2650,
     "image": "https://images.unsplash.com/photo-1505253758473-96b7015fcd40?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df5"
+      "$oid": "6b100354eba59ddb6bc95363"
     },
     "isAvailable": true,
     "stock": 12,
     "isDeal": false,
     "dealIncludes": [],
     "isPopular": false,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.403Z"
+      "$date": "2026-12-02T11:39:00.352Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.403Z"
+      "$date": "2026-12-02T11:39:00.352Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835e0f"
+      "$oid": "6b100354eba59ddb6bc9537f"
     },
     "name": "Mutton Karahi (Half)",
     "slug": "mutton-karahi-half",
@@ -584,24 +607,25 @@
     "price": 2700,
     "image": "https://images.unsplash.com/photo-1631292784640-2b24be784d5d?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df5"
+      "$oid": "6b100354eba59ddb6bc95363"
     },
     "isAvailable": false,
     "stock": null,
     "isDeal": false,
     "dealIncludes": [],
     "isPopular": false,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.403Z"
+      "$date": "2026-12-02T11:39:00.352Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.403Z"
+      "$date": "2026-12-02T11:39:00.352Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835e10"
+      "$oid": "6b100354eba59ddb6bc95380"
     },
     "name": "Chicken Makhni Handi (Half)",
     "slug": "chicken-makhni-handi-half",
@@ -609,24 +633,25 @@
     "price": 1550,
     "image": "https://images.unsplash.com/photo-1606471191009-63994c53433b?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df5"
+      "$oid": "6b100354eba59ddb6bc95363"
     },
     "isAvailable": true,
     "stock": null,
     "isDeal": false,
     "dealIncludes": [],
     "isPopular": false,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.404Z"
+      "$date": "2026-12-02T11:39:00.353Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.404Z"
+      "$date": "2026-12-02T11:39:00.353Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835e11"
+      "$oid": "6b100354eba59ddb6bc95381"
     },
     "name": "Chicken White Handi (Half)",
     "slug": "chicken-white-handi-half",
@@ -634,24 +659,25 @@
     "price": 1600,
     "image": "https://images.unsplash.com/photo-1574653853027-5382a3d23a15?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df5"
+      "$oid": "6b100354eba59ddb6bc95363"
     },
     "isAvailable": true,
     "stock": null,
     "isDeal": false,
     "dealIncludes": [],
     "isPopular": false,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.404Z"
+      "$date": "2026-12-02T11:39:00.353Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.404Z"
+      "$date": "2026-12-02T11:39:00.353Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835e12"
+      "$oid": "6b100354eba59ddb6bc95382"
     },
     "name": "Chicken Biryani",
     "slug": "chicken-biryani",
@@ -659,24 +685,25 @@
     "price": 480,
     "image": "https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df5"
+      "$oid": "6b100354eba59ddb6bc95363"
     },
     "isAvailable": true,
     "stock": null,
     "isDeal": false,
     "dealIncludes": [],
     "isPopular": true,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.404Z"
+      "$date": "2026-12-02T11:39:00.353Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.404Z"
+      "$date": "2026-12-02T11:39:00.353Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835e13"
+      "$oid": "6b100354eba59ddb6bc95383"
     },
     "name": "Malai Boti Roll",
     "slug": "malai-boti-roll",
@@ -684,24 +711,25 @@
     "price": 480,
     "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df6"
+      "$oid": "6b100354eba59ddb6bc95364"
     },
     "isAvailable": true,
     "stock": 30,
     "isDeal": false,
     "dealIncludes": [],
     "isPopular": true,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.404Z"
+      "$date": "2026-12-02T11:39:00.353Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.404Z"
+      "$date": "2026-12-02T11:39:00.353Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835e14"
+      "$oid": "6b100354eba59ddb6bc95384"
     },
     "name": "Chicken Shawarma Roll",
     "slug": "chicken-shawarma-roll",
@@ -709,24 +737,25 @@
     "price": 420,
     "image": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df6"
+      "$oid": "6b100354eba59ddb6bc95364"
     },
     "isAvailable": true,
     "stock": null,
     "isDeal": false,
     "dealIncludes": [],
     "isPopular": false,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.404Z"
+      "$date": "2026-12-02T11:39:00.353Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.404Z"
+      "$date": "2026-12-02T11:39:00.353Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835e15"
+      "$oid": "6b100354eba59ddb6bc95385"
     },
     "name": "Zinger Burger",
     "slug": "zinger-burger",
@@ -734,24 +763,25 @@
     "price": 650,
     "image": "https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df6"
+      "$oid": "6b100354eba59ddb6bc95364"
     },
     "isAvailable": true,
     "stock": null,
     "isDeal": false,
     "dealIncludes": [],
     "isPopular": true,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.404Z"
+      "$date": "2026-12-02T11:39:00.353Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.404Z"
+      "$date": "2026-12-02T11:39:00.353Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835e16"
+      "$oid": "6b100354eba59ddb6bc95386"
     },
     "name": "Classic Beef Burger",
     "slug": "classic-beef-burger",
@@ -759,24 +789,25 @@
     "price": 790,
     "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df6"
+      "$oid": "6b100354eba59ddb6bc95364"
     },
     "isAvailable": true,
     "stock": null,
     "isDeal": false,
     "dealIncludes": [],
     "isPopular": false,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.405Z"
+      "$date": "2026-12-02T11:39:00.353Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.405Z"
+      "$date": "2026-12-02T11:39:00.353Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835e17"
+      "$oid": "6b100354eba59ddb6bc95387"
     },
     "name": "Double Smash Burger",
     "slug": "double-smash-burger",
@@ -784,24 +815,25 @@
     "price": 1090,
     "image": "https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df6"
+      "$oid": "6b100354eba59ddb6bc95364"
     },
     "isAvailable": true,
     "stock": null,
     "isDeal": false,
     "dealIncludes": [],
     "isPopular": false,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.405Z"
+      "$date": "2026-12-02T11:39:00.353Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.405Z"
+      "$date": "2026-12-02T11:39:00.353Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835e18"
+      "$oid": "6b100354eba59ddb6bc95388"
     },
     "name": "Loaded Masala Fries",
     "slug": "loaded-masala-fries",
@@ -809,24 +841,25 @@
     "price": 520,
     "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df6"
+      "$oid": "6b100354eba59ddb6bc95364"
     },
     "isAvailable": true,
     "stock": null,
     "isDeal": false,
     "dealIncludes": [],
     "isPopular": false,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.405Z"
+      "$date": "2026-12-02T11:39:00.353Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.405Z"
+      "$date": "2026-12-02T11:39:00.353Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835e19"
+      "$oid": "6b100354eba59ddb6bc95389"
     },
     "name": "Fries (Regular)",
     "slug": "fries-regular",
@@ -834,24 +867,25 @@
     "price": 280,
     "image": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df6"
+      "$oid": "6b100354eba59ddb6bc95364"
     },
     "isAvailable": true,
     "stock": null,
     "isDeal": false,
     "dealIncludes": [],
     "isPopular": false,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.405Z"
+      "$date": "2026-12-02T11:39:00.353Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.405Z"
+      "$date": "2026-12-02T11:39:00.353Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835e1a"
+      "$oid": "6b100354eba59ddb6bc9538a"
     },
     "name": "Family BBQ Deal",
     "slug": "family-bbq-deal",
@@ -859,7 +893,7 @@
     "price": 3999,
     "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df7"
+      "$oid": "6b100354eba59ddb6bc95365"
     },
     "isAvailable": true,
     "stock": null,
@@ -873,17 +907,18 @@
       "1.5 L Soft Drink"
     ],
     "isPopular": true,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.405Z"
+      "$date": "2026-12-02T11:39:00.353Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.405Z"
+      "$date": "2026-12-02T11:39:00.353Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835e1b"
+      "$oid": "6b100354eba59ddb6bc9538b"
     },
     "name": "Chai + 2 Paratha Breakfast Deal",
     "slug": "chai-2-paratha-breakfast-deal",
@@ -891,7 +926,7 @@
     "price": 499,
     "image": "https://images.unsplash.com/photo-1619581073186-5b4ae1b0caad?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df7"
+      "$oid": "6b100354eba59ddb6bc95365"
     },
     "isAvailable": true,
     "stock": null,
@@ -902,17 +937,18 @@
       "Fresh yoghurt & achar"
     ],
     "isPopular": false,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.406Z"
+      "$date": "2026-12-02T11:39:00.353Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.406Z"
+      "$date": "2026-12-02T11:39:00.353Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835e1c"
+      "$oid": "6b100354eba59ddb6bc9538c"
     },
     "name": "Karahi Feast for 4",
     "slug": "karahi-feast-for-4",
@@ -920,7 +956,7 @@
     "price": 3299,
     "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df7"
+      "$oid": "6b100354eba59ddb6bc95365"
     },
     "isAvailable": true,
     "stock": null,
@@ -932,17 +968,18 @@
       "1.5 L Soft Drink"
     ],
     "isPopular": false,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.406Z"
+      "$date": "2026-12-02T11:39:00.354Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.406Z"
+      "$date": "2026-12-02T11:39:00.354Z"
     }
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835e1d"
+      "$oid": "6b100354eba59ddb6bc9538d"
     },
     "name": "Zinger Combo Deal",
     "slug": "zinger-combo-deal",
@@ -950,7 +987,7 @@
     "price": 899,
     "image": "https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?auto=format&fit=crop&w=800&q=80",
     "category": {
-      "$oid": "6b0ff28780df6ad033835df7"
+      "$oid": "6b100354eba59ddb6bc95365"
     },
     "isAvailable": true,
     "stock": null,
@@ -961,12 +998,1188 @@
       "1 × Soft Drink (345 ml)"
     ],
     "isPopular": false,
+    "variants": [],
     "__v": 0,
     "createdAt": {
-      "$date": "2026-12-02T10:27:19.406Z"
+      "$date": "2026-12-02T11:39:00.354Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:27:19.406Z"
+      "$date": "2026-12-02T11:39:00.354Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b100354eba59ddb6bc9538e"
+    },
+    "name": "Chicken Tikka Pizza",
+    "slug": "chicken-tikka-pizza",
+    "description": "Stuffed crust available in Regular and Large with cheese or chicken seekh kabab.",
+    "price": 379,
+    "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b100354eba59ddb6bc9535f"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "variants": [
+      {
+        "name": "Small",
+        "price": 379
+      },
+      {
+        "name": "Regular",
+        "price": 709
+      },
+      {
+        "name": "Large",
+        "price": 1119
+      },
+      {
+        "name": "Regular Kabab Stuffed",
+        "price": 1079
+      },
+      {
+        "name": "Large Kabab Stuffed",
+        "price": 1659
+      }
+    ],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T11:39:00.354Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T11:39:00.354Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b100354eba59ddb6bc9538f"
+    },
+    "name": "Chicken Fajita Pizza",
+    "slug": "chicken-fajita-pizza",
+    "description": "Stuffed crust available in Regular and Large with cheese or chicken seekh kabab.",
+    "price": 379,
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b100354eba59ddb6bc9535f"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "variants": [
+      {
+        "name": "Small",
+        "price": 379
+      },
+      {
+        "name": "Regular",
+        "price": 709
+      },
+      {
+        "name": "Large",
+        "price": 1119
+      },
+      {
+        "name": "Regular Kabab Stuffed",
+        "price": 1079
+      },
+      {
+        "name": "Large Kabab Stuffed",
+        "price": 1659
+      }
+    ],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T11:39:00.354Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T11:39:00.354Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b100354eba59ddb6bc95390"
+    },
+    "name": "Fajita Sicilian Pizza",
+    "slug": "fajita-sicilian-pizza",
+    "description": "Stuffed crust available in Regular and Large with cheese or chicken seekh kabab.",
+    "price": 379,
+    "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b100354eba59ddb6bc9535f"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "variants": [
+      {
+        "name": "Small",
+        "price": 379
+      },
+      {
+        "name": "Regular",
+        "price": 709
+      },
+      {
+        "name": "Large",
+        "price": 1119
+      },
+      {
+        "name": "Regular Kabab Stuffed",
+        "price": 1079
+      },
+      {
+        "name": "Large Kabab Stuffed",
+        "price": 1659
+      }
+    ],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T11:39:00.355Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T11:39:00.355Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b100354eba59ddb6bc95391"
+    },
+    "name": "Chicken Supreme Pizza",
+    "slug": "chicken-supreme-pizza",
+    "description": "Stuffed crust available in Regular and Large with cheese or chicken seekh kabab.",
+    "price": 409,
+    "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b100354eba59ddb6bc9535f"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "variants": [
+      {
+        "name": "Small",
+        "price": 409
+      },
+      {
+        "name": "Regular",
+        "price": 829
+      },
+      {
+        "name": "Large",
+        "price": 1259
+      },
+      {
+        "name": "Regular Kabab Stuffed",
+        "price": 1079
+      },
+      {
+        "name": "Large Kabab Stuffed",
+        "price": 1759
+      }
+    ],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T11:39:00.355Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T11:39:00.355Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b100354eba59ddb6bc95392"
+    },
+    "name": "Cheese Lover Pizza",
+    "slug": "cheese-lover-pizza",
+    "description": "Stuffed crust available in Regular and Large with cheese or chicken seekh kabab.",
+    "price": 409,
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b100354eba59ddb6bc9535f"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "variants": [
+      {
+        "name": "Small",
+        "price": 409
+      },
+      {
+        "name": "Regular",
+        "price": 779
+      },
+      {
+        "name": "Large",
+        "price": 1259
+      },
+      {
+        "name": "Regular Kabab Stuffed",
+        "price": 1079
+      },
+      {
+        "name": "Large Kabab Stuffed",
+        "price": 1759
+      }
+    ],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T11:39:00.355Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T11:39:00.355Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b100354eba59ddb6bc95393"
+    },
+    "name": "Veggie Lover Pizza",
+    "slug": "veggie-lover-pizza",
+    "description": "Stuffed crust available in Regular and Large with cheese or chicken seekh kabab.",
+    "price": 349,
+    "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b100354eba59ddb6bc9535f"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "variants": [
+      {
+        "name": "Small",
+        "price": 349
+      },
+      {
+        "name": "Regular",
+        "price": 729
+      },
+      {
+        "name": "Large",
+        "price": 1046
+      },
+      {
+        "name": "Regular Kabab Stuffed",
+        "price": 1046
+      },
+      {
+        "name": "Large Kabab Stuffed",
+        "price": 1659
+      }
+    ],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T11:39:00.355Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T11:39:00.355Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b100354eba59ddb6bc95394"
+    },
+    "name": "Chicken Tikka Supreme Pizza",
+    "slug": "chicken-tikka-supreme-pizza",
+    "description": "Stuffed crust available in Regular and Large with cheese or chicken seekh kabab.",
+    "price": 409,
+    "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b100354eba59ddb6bc9535f"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "variants": [
+      {
+        "name": "Small",
+        "price": 409
+      },
+      {
+        "name": "Regular",
+        "price": 799
+      },
+      {
+        "name": "Large",
+        "price": 1259
+      },
+      {
+        "name": "Regular Kabab Stuffed",
+        "price": 1205
+      },
+      {
+        "name": "Large Kabab Stuffed",
+        "price": 1759
+      }
+    ],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T11:39:00.355Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T11:39:00.355Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b100354eba59ddb6bc95395"
+    },
+    "name": "Chicken Fajita Supreme Pizza",
+    "slug": "chicken-fajita-supreme-pizza",
+    "description": "Stuffed crust available in Regular and Large with cheese or chicken seekh kabab.",
+    "price": 409,
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b100354eba59ddb6bc9535f"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "variants": [
+      {
+        "name": "Small",
+        "price": 409
+      },
+      {
+        "name": "Regular",
+        "price": 799
+      },
+      {
+        "name": "Large",
+        "price": 1259
+      },
+      {
+        "name": "Regular Kabab Stuffed",
+        "price": 1205
+      },
+      {
+        "name": "Large Kabab Stuffed",
+        "price": 1759
+      }
+    ],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T11:39:00.355Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T11:39:00.355Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b100354eba59ddb6bc95396"
+    },
+    "name": "Cream & Cheese Pizza",
+    "slug": "cream-and-cheese-pizza",
+    "description": "Stuffed crust available in Regular and Large with cheese or chicken seekh kabab.",
+    "price": 499,
+    "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b100354eba59ddb6bc9535f"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "variants": [
+      {
+        "name": "Small",
+        "price": 499
+      },
+      {
+        "name": "Regular",
+        "price": 1029
+      },
+      {
+        "name": "Large",
+        "price": 1599
+      },
+      {
+        "name": "Regular Kabab Stuffed",
+        "price": 1259
+      },
+      {
+        "name": "Large Kabab Stuffed",
+        "price": 1929
+      }
+    ],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T11:39:00.355Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T11:39:00.355Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b100354eba59ddb6bc95397"
+    },
+    "name": "Afghani Tikka Pizza",
+    "slug": "afghani-tikka-pizza",
+    "description": "Stuffed crust available in Regular and Large with cheese or chicken seekh kabab.",
+    "price": 499,
+    "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b100354eba59ddb6bc9535f"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "variants": [
+      {
+        "name": "Small",
+        "price": 499
+      },
+      {
+        "name": "Regular",
+        "price": 1029
+      },
+      {
+        "name": "Large",
+        "price": 1599
+      },
+      {
+        "name": "Regular Kabab Stuffed",
+        "price": 1259
+      },
+      {
+        "name": "Large Kabab Stuffed",
+        "price": 1929
+      }
+    ],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T11:39:00.355Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T11:39:00.355Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b100354eba59ddb6bc95398"
+    },
+    "name": "Arabian Ranch Pizza",
+    "slug": "arabian-ranch-pizza",
+    "description": "Stuffed crust available in Regular and Large with cheese or chicken seekh kabab.",
+    "price": 499,
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b100354eba59ddb6bc9535f"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": true,
+    "variants": [
+      {
+        "name": "Small",
+        "price": 499
+      },
+      {
+        "name": "Regular",
+        "price": 1029
+      },
+      {
+        "name": "Large",
+        "price": 1599
+      },
+      {
+        "name": "Regular Kabab Stuffed",
+        "price": 1259
+      },
+      {
+        "name": "Large Kabab Stuffed",
+        "price": 1929
+      }
+    ],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T11:39:00.355Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T11:39:00.355Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b100354eba59ddb6bc95399"
+    },
+    "name": "Mayo Malai Boti Pizza",
+    "slug": "mayo-malai-boti-pizza",
+    "description": "Stuffed crust available in Regular and Large with cheese or chicken seekh kabab.",
+    "price": 499,
+    "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b100354eba59ddb6bc9535f"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": true,
+    "variants": [
+      {
+        "name": "Small",
+        "price": 499
+      },
+      {
+        "name": "Regular",
+        "price": 1029
+      },
+      {
+        "name": "Large",
+        "price": 1599
+      },
+      {
+        "name": "Regular Kabab Stuffed",
+        "price": 1259
+      },
+      {
+        "name": "Large Kabab Stuffed",
+        "price": 1929
+      }
+    ],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T11:39:00.356Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T11:39:00.356Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b100354eba59ddb6bc9539a"
+    },
+    "name": "Spicy Ranch Pizza",
+    "slug": "spicy-ranch-pizza",
+    "description": "Stuffed crust available in Regular and Large with cheese or chicken seekh kabab.",
+    "price": 499,
+    "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b100354eba59ddb6bc9535f"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": true,
+    "variants": [
+      {
+        "name": "Small",
+        "price": 499
+      },
+      {
+        "name": "Regular",
+        "price": 1029
+      },
+      {
+        "name": "Large",
+        "price": 1599
+      },
+      {
+        "name": "Regular Kabab Stuffed",
+        "price": 1259
+      },
+      {
+        "name": "Large Kabab Stuffed",
+        "price": 1929
+      }
+    ],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T11:39:00.356Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T11:39:00.356Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b100354eba59ddb6bc9539b"
+    },
+    "name": "Behari Kabab Pizza",
+    "slug": "behari-kabab-pizza",
+    "description": "Stuffed crust available in Regular and Large with cheese or chicken seekh kabab.",
+    "price": 499,
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b100354eba59ddb6bc9535f"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": true,
+    "variants": [
+      {
+        "name": "Small",
+        "price": 499
+      },
+      {
+        "name": "Regular",
+        "price": 1029
+      },
+      {
+        "name": "Large",
+        "price": 1599
+      },
+      {
+        "name": "Regular Kabab Stuffed",
+        "price": 1259
+      },
+      {
+        "name": "Large Kabab Stuffed",
+        "price": 1929
+      }
+    ],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T11:39:00.356Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T11:39:00.356Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b100354eba59ddb6bc9539c"
+    },
+    "name": "Peri Peri Pizza",
+    "slug": "peri-peri-pizza",
+    "description": "Stuffed crust available in Regular and Large with cheese or chicken seekh kabab.",
+    "price": 499,
+    "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b100354eba59ddb6bc9535f"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": true,
+    "variants": [
+      {
+        "name": "Small",
+        "price": 499
+      },
+      {
+        "name": "Regular",
+        "price": 1029
+      },
+      {
+        "name": "Large",
+        "price": 1599
+      },
+      {
+        "name": "Regular Kabab Stuffed",
+        "price": 1259
+      },
+      {
+        "name": "Large Kabab Stuffed",
+        "price": 1929
+      }
+    ],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T11:39:00.356Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T11:39:00.356Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b100354eba59ddb6bc9539d"
+    },
+    "name": "Kababi Nawabi Pizza",
+    "slug": "kababi-nawabi-pizza",
+    "description": "Stuffed crust available in Regular and Large with cheese or chicken seekh kabab.",
+    "price": 499,
+    "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b100354eba59ddb6bc9535f"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": true,
+    "variants": [
+      {
+        "name": "Small",
+        "price": 499
+      },
+      {
+        "name": "Regular",
+        "price": 1029
+      },
+      {
+        "name": "Large",
+        "price": 1599
+      },
+      {
+        "name": "Regular Kabab Stuffed",
+        "price": 1259
+      },
+      {
+        "name": "Large Kabab Stuffed",
+        "price": 1929
+      }
+    ],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T11:39:00.356Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T11:39:00.356Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b100354eba59ddb6bc9539e"
+    },
+    "name": "Tex Max Pizza",
+    "slug": "tex-max-pizza",
+    "description": "Stuffed crust available in Regular and Large with cheese or chicken seekh kabab.",
+    "price": 499,
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b100354eba59ddb6bc9535f"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": true,
+    "variants": [
+      {
+        "name": "Small",
+        "price": 499
+      },
+      {
+        "name": "Regular",
+        "price": 1029
+      },
+      {
+        "name": "Large",
+        "price": 1599
+      },
+      {
+        "name": "Regular Kabab Stuffed",
+        "price": 1259
+      },
+      {
+        "name": "Large Kabab Stuffed",
+        "price": 1929
+      }
+    ],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T11:39:00.356Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T11:39:00.356Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b100354eba59ddb6bc9539f"
+    },
+    "name": "Cloudy Max Pizza",
+    "slug": "cloudy-max-pizza",
+    "description": "Stuffed crust available in Regular and Large with cheese or chicken seekh kabab.",
+    "price": 499,
+    "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b100354eba59ddb6bc9535f"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": true,
+    "variants": [
+      {
+        "name": "Small",
+        "price": 499
+      },
+      {
+        "name": "Regular",
+        "price": 1029
+      },
+      {
+        "name": "Large",
+        "price": 1599
+      },
+      {
+        "name": "Regular Kabab Stuffed",
+        "price": 1259
+      },
+      {
+        "name": "Large Kabab Stuffed",
+        "price": 1929
+      }
+    ],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T11:39:00.357Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T11:39:00.357Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b100354eba59ddb6bc953a0"
+    },
+    "name": "Dynamite Pizza",
+    "slug": "dynamite-pizza",
+    "description": "Stuffed crust available in Regular and Large with cheese or chicken seekh kabab.",
+    "price": 499,
+    "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b100354eba59ddb6bc9535f"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": true,
+    "variants": [
+      {
+        "name": "Small",
+        "price": 499
+      },
+      {
+        "name": "Regular",
+        "price": 1029
+      },
+      {
+        "name": "Large",
+        "price": 1599
+      },
+      {
+        "name": "Regular Kabab Stuffed",
+        "price": 1259
+      },
+      {
+        "name": "Large Kabab Stuffed",
+        "price": 1929
+      }
+    ],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T11:39:00.357Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T11:39:00.357Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b100354eba59ddb6bc953a1"
+    },
+    "name": "Crown Crust Pizza",
+    "slug": "crown-crust-pizza",
+    "description": "Our hot-sale crown crust, served only with kabab-stuffed crust. Stuffed crust available in Regular and Large with cheese or chicken seekh kabab.",
+    "price": 1259,
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b100354eba59ddb6bc9535f"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": true,
+    "variants": [
+      {
+        "name": "Regular Kabab Stuffed",
+        "price": 1259
+      },
+      {
+        "name": "Large Kabab Stuffed",
+        "price": 1929
+      }
+    ],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T11:39:00.357Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T11:39:00.357Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b100354eba59ddb6bc953a2"
+    },
+    "name": "Veggie Wrap",
+    "slug": "veggie-wrap",
+    "description": "Crunchy vegetables, cheese and garlic mayo rolled in a soft tortilla.",
+    "price": 349,
+    "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b100354eba59ddb6bc95366"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "variants": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T11:39:00.358Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T11:39:00.358Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b100354eba59ddb6bc953a3"
+    },
+    "name": "Veggie Paratha Roll",
+    "slug": "veggie-paratha-roll",
+    "description": "Spiced vegetables and mint chutney wrapped in a flaky paratha.",
+    "price": 299,
+    "image": "https://images.unsplash.com/photo-1561651823-34feb02250e4?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b100354eba59ddb6bc95366"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "variants": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T11:39:00.359Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T11:39:00.359Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b100354eba59ddb6bc953a4"
+    },
+    "name": "Veggie Burger",
+    "slug": "veggie-burger",
+    "description": "Crispy vegetable patty with lettuce, tomato and our signature sauce.",
+    "price": 349,
+    "image": "https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b100354eba59ddb6bc95366"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "variants": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T11:39:00.360Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T11:39:00.360Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b100354eba59ddb6bc953a5"
+    },
+    "name": "Veggie Mexican Sandwich",
+    "slug": "veggie-mexican-sandwich",
+    "description": "Toasted sandwich loaded with beans, peppers, jalapeños and melted cheese.",
+    "price": 449,
+    "image": "https://images.unsplash.com/photo-1599974579688-8dbdd335c77f?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b100354eba59ddb6bc95366"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "variants": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T11:39:00.360Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T11:39:00.360Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b100354eba59ddb6bc953a6"
+    },
+    "name": "Extra Cheese",
+    "slug": "extra-cheese",
+    "description": "Extra cheese topping for your pizza — pick the size that matches your pizza.",
+    "price": 99,
+    "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b100354eba59ddb6bc95367"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "variants": [
+      {
+        "name": "Small",
+        "price": 99
+      },
+      {
+        "name": "Regular",
+        "price": 129
+      },
+      {
+        "name": "Large",
+        "price": 229
+      }
+    ],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T11:39:00.360Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T11:39:00.360Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b100354eba59ddb6bc953a7"
+    },
+    "name": "Extra Chicken",
+    "slug": "extra-chicken",
+    "description": "Extra chicken topping for your pizza — pick the size that matches your pizza.",
+    "price": 99,
+    "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b100354eba59ddb6bc95367"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "variants": [
+      {
+        "name": "Small",
+        "price": 99
+      },
+      {
+        "name": "Regular",
+        "price": 129
+      },
+      {
+        "name": "Large",
+        "price": 199
+      }
+    ],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T11:39:00.360Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T11:39:00.360Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b100354eba59ddb6bc953a8"
+    },
+    "name": "Extra Vegetable",
+    "slug": "extra-vegetable",
+    "description": "Extra vegetable topping for your pizza — pick the size that matches your pizza.",
+    "price": 49,
+    "image": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b100354eba59ddb6bc95367"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "variants": [
+      {
+        "name": "Small",
+        "price": 49
+      },
+      {
+        "name": "Regular",
+        "price": 79
+      },
+      {
+        "name": "Large",
+        "price": 89
+      }
+    ],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T11:39:00.361Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T11:39:00.361Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b100354eba59ddb6bc953a9"
+    },
+    "name": "Dip Sauce",
+    "slug": "dip-sauce",
+    "description": "Garlic mayo or spicy dip on the side.",
+    "price": 50,
+    "image": "https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?auto=format&fit=crop&w=800&q=80",
+    "category": {
+      "$oid": "6b100354eba59ddb6bc95367"
+    },
+    "isAvailable": true,
+    "stock": null,
+    "isDeal": false,
+    "dealIncludes": [],
+    "isPopular": false,
+    "variants": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-02T11:39:00.361Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T11:39:00.361Z"
     }
   }
 ]

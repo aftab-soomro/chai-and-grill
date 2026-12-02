@@ -13,7 +13,7 @@ export default function HeroVisual({ src, alt }) {
       {/* slowly rotating dashed ring behind the photo */}
       <div
         aria-hidden="true"
-        className="absolute -inset-6 animate-spin-slow rounded-[3rem] border-2 border-dashed border-grill-500/40"
+        className="absolute -inset-6 hidden animate-spin-slow rounded-[3rem] sm:block border-2 border-dashed border-grill-500/40"
       />
       <div {...tilt} className="tilt relative">
         <div className="relative aspect-[4/3.3] overflow-hidden rounded-[2.5rem] shadow-lift ring-4 ring-grill-500">
@@ -22,7 +22,7 @@ export default function HeroVisual({ src, alt }) {
           <span className="tilt-glare" aria-hidden="true" />
         </div>
 
-        <div className="glass absolute -bottom-6 left-3 flex animate-float items-center gap-3 rounded-2xl p-3 pr-5 text-chai-950 sm:-left-8">
+        <div className="glass-strong absolute -bottom-6 left-3 flex animate-float items-center gap-3 rounded-2xl p-3 pr-5 text-chai-950 sm:-left-8">
           <span className="grid h-11 w-11 place-items-center rounded-xl bg-grill-500 text-chai-950">
             <FlameIcon className="h-6 w-6" />
           </span>

@@ -1,27 +1,29 @@
 [
   {
     "_id": {
-      "$oid": "6b0ff28980df6ad033835e26"
+      "$oid": "6b100357eba59ddb6bc953b2"
     },
     "user": {
-      "$oid": "6b0ff28680df6ad033835def"
+      "$oid": "6b100352eba59ddb6bc9535c"
     },
     "items": [
       {
         "menuItem": {
-          "$oid": "6b0ff28780df6ad033835e06"
+          "$oid": "6b100354eba59ddb6bc95376"
         },
+        "variantName": "",
         "quantity": 1
       },
       {
         "menuItem": {
-          "$oid": "6b0ff28780df6ad033835df9"
+          "$oid": "6b100354eba59ddb6bc95369"
         },
+        "variantName": "",
         "quantity": 2
       }
     ],
     "updatedAt": {
-      "$date": "2026-12-02T10:27:21.717Z"
+      "$date": "2026-12-02T11:39:03.046Z"
     },
     "__v": 0
   }

@@ -52,7 +52,7 @@ export default async function HomePage() {
                 Express Kitchen · Sukkur
               </span>
             </div>
-            <h1 className="mt-6 font-display text-4xl leading-[1.1] font-semibold tracking-tight sm:text-5xl lg:text-6xl">
+            <h1 className="mt-6 font-display text-4xl leading-[1.25] font-semibold tracking-tight sm:text-5xl lg:text-6xl">
               Near, far, wherever you are —{" "}
               <span className="box-decoration-clone rounded-lg bg-grill-500 px-2 text-chai-950">we are delivering!</span>
             </h1>

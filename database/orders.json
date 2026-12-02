@@ -1,26 +1,28 @@
 [
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835e1e"
+      "$oid": "6b100354eba59ddb6bc953aa"
     },
     "orderNumber": "CG-1001",
     "user": {
-      "$oid": "6b0ff28680df6ad033835def"
+      "$oid": "6b100352eba59ddb6bc9535c"
     },
     "items": [
       {
         "menuItem": {
-          "$oid": "6b0ff28780df6ad033835e1a"
+          "$oid": "6b100354eba59ddb6bc9538a"
         },
         "name": "Family BBQ Deal",
+        "variantName": "",
         "price": 3999,
         "quantity": 1
       },
       {
         "menuItem": {
-          "$oid": "6b0ff28780df6ad033835dfb"
+          "$oid": "6b100354eba59ddb6bc9536b"
         },
         "name": "Mint Margarita",
+        "variantName": "",
         "price": 350,
         "quantity": 2
       }
@@ -40,65 +42,67 @@
     "paymentStatus": "PAID",
     "paymentRef": "",
     "paidAt": {
-      "$date": "2026-11-26T08:15:19.678Z"
+      "$date": "2026-11-26T09:27:00.901Z"
     },
     "status": "DELIVERED",
     "statusHistory": [
       {
         "status": "RECEIVED",
         "at": {
-          "$date": "2026-11-26T07:27:19.678Z"
+          "$date": "2026-11-26T08:39:00.901Z"
         }
       },
       {
         "status": "PREPARING",
         "at": {
-          "$date": "2026-11-26T07:31:19.678Z"
+          "$date": "2026-11-26T08:43:00.901Z"
         }
       },
       {
         "status": "OUT_FOR_DELIVERY",
         "at": {
-          "$date": "2026-11-26T07:49:19.678Z"
+          "$date": "2026-11-26T09:01:00.901Z"
         }
       },
       {
         "status": "DELIVERED",
         "at": {
-          "$date": "2026-11-26T08:15:19.678Z"
+          "$date": "2026-11-26T09:27:00.901Z"
         }
       }
     ],
     "createdAt": {
-      "$date": "2026-11-26T07:27:19.678Z"
+      "$date": "2026-11-26T08:39:00.901Z"
     },
     "updatedAt": {
-      "$date": "2026-11-26T07:27:19.678Z"
+      "$date": "2026-11-26T08:39:00.901Z"
     },
     "__v": 0
   },
   {
     "_id": {
-      "$oid": "6b0ff28780df6ad033835e1f"
+      "$oid": "6b100355eba59ddb6bc953ab"
     },
     "orderNumber": "CG-1002",
     "user": {
-      "$oid": "6b0ff28680df6ad033835df0"
+      "$oid": "6b100353eba59ddb6bc9535d"
     },
     "items": [
       {
         "menuItem": {
-          "$oid": "6b0ff28780df6ad033835e0e"
+          "$oid": "6b100354eba59ddb6bc9537e"
         },
         "name": "Chicken Karahi (Full)",
+        "variantName": "",
         "price": 2650,
         "quantity": 1
       },
       {
         "menuItem": {
-          "$oid": "6b0ff28780df6ad033835dff"
+          "$oid": "6b100354eba59ddb6bc9536f"
         },
         "name": "Soft Drink (345 ml)",
+        "variantName": "",
         "price": 120,
         "quantity": 4
       }
@@ -118,57 +122,58 @@
     "paymentStatus": "PAID",
     "paymentRef": "DEMO-SEED-2",
     "paidAt": {
-      "$date": "2026-11-27T09:45:19.911Z"
+      "$date": "2026-11-27T10:57:01.199Z"
     },
     "status": "DELIVERED",
     "statusHistory": [
       {
         "status": "RECEIVED",
         "at": {
-          "$date": "2026-11-27T08:57:19.911Z"
+          "$date": "2026-11-27T10:09:01.199Z"
         }
       },
       {
         "status": "PREPARING",
         "at": {
-          "$date": "2026-11-27T09:01:19.911Z"
+          "$date": "2026-11-27T10:13:01.199Z"
         }
       },
       {
         "status": "OUT_FOR_DELIVERY",
         "at": {
-          "$date": "2026-11-27T09:19:19.911Z"
+          "$date": "2026-11-27T10:31:01.199Z"
         }
       },
       {
         "status": "DELIVERED",
         "at": {
-          "$date": "2026-11-27T09:45:19.911Z"
+          "$date": "2026-11-27T10:57:01.199Z"
         }
       }
     ],
     "createdAt": {
-      "$date": "2026-11-27T08:57:19.911Z"
+      "$date": "2026-11-27T10:09:01.199Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T08:57:19.911Z"
+      "$date": "2026-11-27T10:09:01.199Z"
     },
     "__v": 0
   },
   {
     "_id": {
-      "$oid": "6b0ff28880df6ad033835e20"
+      "$oid": "6b100355eba59ddb6bc953ac"
     },
     "orderNumber": "CG-1003",
     "user": {
-      "$oid": "6b0ff28680df6ad033835def"
+      "$oid": "6b100352eba59ddb6bc9535c"
     },
     "items": [
       {
         "menuItem": {
-          "$oid": "6b0ff28780df6ad033835e1d"
+          "$oid": "6b100354eba59ddb6bc9538d"
         },
         "name": "Zinger Combo Deal",
+        "variantName": "",
         "price": 899,
         "quantity": 2
       }
@@ -193,54 +198,57 @@
       {
         "status": "RECEIVED",
         "at": {
-          "$date": "2026-11-28T05:27:20.235Z"
+          "$date": "2026-11-28T06:39:01.431Z"
         }
       },
       {
         "status": "CANCELLED",
         "at": {
-          "$date": "2026-11-28T05:33:20.235Z"
+          "$date": "2026-11-28T06:45:01.431Z"
         }
       }
     ],
     "createdAt": {
-      "$date": "2026-11-28T05:27:20.235Z"
+      "$date": "2026-11-28T06:39:01.431Z"
     },
     "updatedAt": {
-      "$date": "2026-11-28T05:27:20.235Z"
+      "$date": "2026-11-28T06:39:01.431Z"
     },
     "__v": 0
   },
   {
     "_id": {
-      "$oid": "6b0ff28880df6ad033835e21"
+      "$oid": "6b100355eba59ddb6bc953ad"
     },
     "orderNumber": "CG-1004",
     "user": {
-      "$oid": "6b0ff28680df6ad033835df1"
+      "$oid": "6b100353eba59ddb6bc9535e"
     },
     "items": [
       {
         "menuItem": {
-          "$oid": "6b0ff28780df6ad033835e05"
+          "$oid": "6b100354eba59ddb6bc95375"
         },
         "name": "Chicken Tikka (Leg Piece)",
+        "variantName": "",
         "price": 520,
         "quantity": 2
       },
       {
         "menuItem": {
-          "$oid": "6b0ff28780df6ad033835e06"
+          "$oid": "6b100354eba59ddb6bc95376"
         },
         "name": "Seekh Kebab (4 pcs)",
+        "variantName": "",
         "price": 780,
         "quantity": 1
       },
       {
         "menuItem": {
-          "$oid": "6b0ff28780df6ad033835df8"
+          "$oid": "6b100354eba59ddb6bc95368"
         },
         "name": "Doodh Patti",
+        "variantName": "",
         "price": 150,
         "quantity": 2
       }
@@ -260,73 +268,76 @@
     "paymentStatus": "PAID",
     "paymentRef": "",
     "paidAt": {
-      "$date": "2026-11-29T10:15:20.412Z"
+      "$date": "2026-11-29T11:27:01.611Z"
     },
     "status": "DELIVERED",
     "statusHistory": [
       {
         "status": "RECEIVED",
         "at": {
-          "$date": "2026-11-29T09:27:20.412Z"
+          "$date": "2026-11-29T10:39:01.611Z"
         }
       },
       {
         "status": "PREPARING",
         "at": {
-          "$date": "2026-11-29T09:31:20.412Z"
+          "$date": "2026-11-29T10:43:01.611Z"
         }
       },
       {
         "status": "OUT_FOR_DELIVERY",
         "at": {
-          "$date": "2026-11-29T09:49:20.412Z"
+          "$date": "2026-11-29T11:01:01.611Z"
         }
       },
       {
         "status": "DELIVERED",
         "at": {
-          "$date": "2026-11-29T10:15:20.412Z"
+          "$date": "2026-11-29T11:27:01.611Z"
         }
       }
     ],
     "createdAt": {
-      "$date": "2026-11-29T09:27:20.412Z"
+      "$date": "2026-11-29T10:39:01.611Z"
     },
     "updatedAt": {
-      "$date": "2026-11-29T09:27:20.412Z"
+      "$date": "2026-11-29T10:39:01.611Z"
     },
     "__v": 0
   },
   {
     "_id": {
-      "$oid": "6b0ff28880df6ad033835e22"
+      "$oid": "6b100355eba59ddb6bc953ae"
     },
     "orderNumber": "CG-1005",
     "user": {
-      "$oid": "6b0ff28680df6ad033835def"
+      "$oid": "6b100352eba59ddb6bc9535c"
     },
     "items": [
       {
         "menuItem": {
-          "$oid": "6b0ff28780df6ad033835e13"
+          "$oid": "6b100354eba59ddb6bc95383"
         },
         "name": "Malai Boti Roll",
+        "variantName": "",
         "price": 480,
         "quantity": 3
       },
       {
         "menuItem": {
-          "$oid": "6b0ff28780df6ad033835e18"
+          "$oid": "6b100354eba59ddb6bc95388"
         },
         "name": "Loaded Masala Fries",
+        "variantName": "",
         "price": 520,
         "quantity": 1
       },
       {
         "menuItem": {
-          "$oid": "6b0ff28780df6ad033835dff"
+          "$oid": "6b100354eba59ddb6bc9536f"
         },
         "name": "Soft Drink (345 ml)",
+        "variantName": "",
         "price": 120,
         "quantity": 3
       }
@@ -346,73 +357,76 @@
     "paymentStatus": "PAID",
     "paymentRef": "DEMO-SEED-5",
     "paidAt": {
-      "$date": "2026-11-30T07:15:20.661Z"
+      "$date": "2026-11-30T08:27:01.830Z"
     },
     "status": "DELIVERED",
     "statusHistory": [
       {
         "status": "RECEIVED",
         "at": {
-          "$date": "2026-11-30T06:27:20.661Z"
+          "$date": "2026-11-30T07:39:01.830Z"
         }
       },
       {
         "status": "PREPARING",
         "at": {
-          "$date": "2026-11-30T06:31:20.661Z"
+          "$date": "2026-11-30T07:43:01.830Z"
         }
       },
       {
         "status": "OUT_FOR_DELIVERY",
         "at": {
-          "$date": "2026-11-30T06:49:20.661Z"
+          "$date": "2026-11-30T08:01:01.830Z"
         }
       },
       {
         "status": "DELIVERED",
         "at": {
-          "$date": "2026-11-30T07:15:20.661Z"
+          "$date": "2026-11-30T08:27:01.830Z"
         }
       }
     ],
     "createdAt": {
-      "$date": "2026-11-30T06:27:20.661Z"
+      "$date": "2026-11-30T07:39:01.830Z"
     },
     "updatedAt": {
-      "$date": "2026-11-30T06:27:20.661Z"
+      "$date": "2026-11-30T07:39:01.830Z"
     },
     "__v": 0
   },
   {
     "_id": {
-      "$oid": "6b0ff28880df6ad033835e23"
+      "$oid": "6b100356eba59ddb6bc953af"
     },
     "orderNumber": "CG-1006",
     "user": {
-      "$oid": "6b0ff28680df6ad033835df0"
+      "$oid": "6b100353eba59ddb6bc9535d"
     },
     "items": [
       {
         "menuItem": {
-          "$oid": "6b0ff28780df6ad033835e0d"
+          "$oid": "6b100354eba59ddb6bc9537d"
         },
         "name": "Chicken Karahi (Half)",
+        "variantName": "",
         "price": 1450,
         "quantity": 1
       },
       {
         "menuItem": {
-          "$oid": "6b0ff28780df6ad033835e12"
+          "$oid": "6b100354eba59ddb6bc95382"
         },
         "name": "Chicken Biryani",
+        "variantName": "",
         "price": 480,
         "quantity": 2
       },
       {
         "menuItem": {
-          "$oid": "6b0ff28780df6ad033835df9"
+          "$oid": "6b100354eba59ddb6bc95369"
         },
         "name": "Kashmiri Chai",
+        "variantName": "",
         "price": 280,
         "quantity": 2
       }
@@ -437,60 +451,63 @@
       {
         "status": "RECEIVED",
         "at": {
-          "$date": "2026-12-02T09:17:20.912Z"
+          "$date": "2026-12-02T10:29:02.021Z"
         }
       },
       {
         "status": "PREPARING",
         "at": {
-          "$date": "2026-12-02T09:21:20.912Z"
+          "$date": "2026-12-02T10:33:02.021Z"
         }
       },
       {
         "status": "OUT_FOR_DELIVERY",
         "at": {
-          "$date": "2026-12-02T09:39:20.912Z"
+          "$date": "2026-12-02T10:51:02.021Z"
         }
       }
     ],
     "createdAt": {
-      "$date": "2026-12-02T09:17:20.912Z"
+      "$date": "2026-12-02T10:29:02.021Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T09:17:20.912Z"
+      "$date": "2026-12-02T10:29:02.021Z"
     },
     "__v": 0
   },
   {
     "_id": {
-      "$oid": "6b0ff28980df6ad033835e24"
+      "$oid": "6b100356eba59ddb6bc953b0"
     },
     "orderNumber": "CG-1007",
     "user": {
-      "$oid": "6b0ff28680df6ad033835df1"
+      "$oid": "6b100353eba59ddb6bc9535e"
     },
     "items": [
       {
         "menuItem": {
-          "$oid": "6b0ff28780df6ad033835e15"
+          "$oid": "6b100354eba59ddb6bc95385"
         },
         "name": "Zinger Burger",
+        "variantName": "",
         "price": 650,
         "quantity": 2
       },
       {
         "menuItem": {
-          "$oid": "6b0ff28780df6ad033835e19"
+          "$oid": "6b100354eba59ddb6bc95389"
         },
         "name": "Fries (Regular)",
+        "variantName": "",
         "price": 280,
         "quantity": 1
       },
       {
         "menuItem": {
-          "$oid": "6b0ff28780df6ad033835dfd"
+          "$oid": "6b100354eba59ddb6bc9536d"
         },
         "name": "Lemon Iced Tea",
+        "variantName": "",
         "price": 320,
         "quantity": 2
       }
@@ -510,61 +527,64 @@
     "paymentStatus": "PAID",
     "paymentRef": "DEMO-SEED-7",
     "paidAt": {
-      "$date": "2026-12-02T09:56:21.090Z"
+      "$date": "2026-12-02T11:08:02.343Z"
     },
     "status": "PREPARING",
     "statusHistory": [
       {
         "status": "RECEIVED",
         "at": {
-          "$date": "2026-12-02T09:52:21.090Z"
+          "$date": "2026-12-02T11:04:02.343Z"
         }
       },
       {
         "status": "PREPARING",
         "at": {
-          "$date": "2026-12-02T09:56:21.090Z"
+          "$date": "2026-12-02T11:08:02.343Z"
         }
       }
     ],
     "createdAt": {
-      "$date": "2026-12-02T09:52:21.090Z"
+      "$date": "2026-12-02T11:04:02.343Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T09:52:21.090Z"
+      "$date": "2026-12-02T11:04:02.343Z"
     },
     "__v": 0
   },
   {
     "_id": {
-      "$oid": "6b0ff28980df6ad033835e25"
+      "$oid": "6b100356eba59ddb6bc953b1"
     },
     "orderNumber": "CG-1008",
     "user": {
-      "$oid": "6b0ff28680df6ad033835def"
+      "$oid": "6b100352eba59ddb6bc9535c"
     },
     "items": [
       {
         "menuItem": {
-          "$oid": "6b0ff28780df6ad033835e1b"
+          "$oid": "6b100354eba59ddb6bc9538b"
         },
         "name": "Chai + 2 Paratha Breakfast Deal",
+        "variantName": "",
         "price": 499,
         "quantity": 1
       },
       {
         "menuItem": {
-          "$oid": "6b0ff28780df6ad033835df8"
+          "$oid": "6b100354eba59ddb6bc95368"
         },
         "name": "Doodh Patti",
+        "variantName": "",
         "price": 150,
         "quantity": 1
       },
       {
         "menuItem": {
-          "$oid": "6b0ff28780df6ad033835e04"
+          "$oid": "6b100354eba59ddb6bc95374"
         },
         "name": "Aloo Samosa (2 pcs)",
+        "variantName": "",
         "price": 120,
         "quantity": 2
       }
@@ -589,15 +609,15 @@
       {
         "status": "RECEIVED",
         "at": {
-          "$date": "2026-12-02T10:19:21.276Z"
+          "$date": "2026-12-02T11:31:02.643Z"
         }
       }
     ],
     "createdAt": {
-      "$date": "2026-12-02T10:19:21.276Z"
+      "$date": "2026-12-02T11:31:02.643Z"
     },
     "updatedAt": {
-      "$date": "2026-12-02T10:19:21.276Z"
+      "$date": "2026-12-02T11:31:02.643Z"
     },
     "__v": 0
   }

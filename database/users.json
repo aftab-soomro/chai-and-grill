@@ -1,57 +1,57 @@
 [
   {
     "_id": {
-      "$oid": "6b0ff28580df6ad033835dee"
+      "$oid": "6b100352eba59ddb6bc9535b"
     },
     "name": "Admin",
     "email": "admin@chaiandgrill.pk",
     "phone": "03001110000",
-    "passwordHash": "$2b$10$A1.HpZsinyR/vCQMZ5sjLe.xAo3vxHYc4ULaOHM2XAoVeI1yn/Vle",
+    "passwordHash": "$2b$10$9HIdGvLcgWAd0deg/O.3Vet8vVEBWd8zdQJeNOqfsWYBteY18iFDm",
     "role": "admin",
     "createdAt": {
-      "$date": "2026-12-02T10:27:17.856Z"
+      "$date": "2026-12-02T11:38:58.481Z"
     },
     "__v": 0
   },
   {
     "_id": {
-      "$oid": "6b0ff28680df6ad033835def"
+      "$oid": "6b100352eba59ddb6bc9535c"
     },
     "name": "Ahmed Khan",
     "email": "customer@test.pk",
     "phone": "03001234567",
-    "passwordHash": "$2b$10$a9qeuiZzLobyR1dmG/zHkOb2NvbWD02ukrPaQamyQhkY1EzSMDL7e",
+    "passwordHash": "$2b$10$DoisVupvQpMqt/dR.09Y/eh9C7Yz39nIjkPqtdycmnqplRD5TEqhm",
     "role": "customer",
     "createdAt": {
-      "$date": "2026-12-02T10:27:18.162Z"
+      "$date": "2026-12-02T11:38:58.941Z"
     },
     "__v": 0
   },
   {
     "_id": {
-      "$oid": "6b0ff28680df6ad033835df0"
+      "$oid": "6b100353eba59ddb6bc9535d"
     },
     "name": "Ayesha Malik",
     "email": "ayesha@test.pk",
     "phone": "03211234567",
-    "passwordHash": "$2b$10$ndczA41PmNEEQ9V08MA3cuAbNXdzWMd5LAm.J.AtW9nLlOaMs4QvO",
+    "passwordHash": "$2b$10$bpbkLgRb94hTzzfZjhOgbOC0KeCJ1UEnHTW2WQ9XonrVl18qZWEmi",
     "role": "customer",
     "createdAt": {
-      "$date": "2026-12-02T10:27:18.563Z"
+      "$date": "2026-12-02T11:38:59.366Z"
     },
     "__v": 0
   },
   {
     "_id": {
-      "$oid": "6b0ff28680df6ad033835df1"
+      "$oid": "6b100353eba59ddb6bc9535e"
     },
     "name": "Bilal Hussain",
     "email": "bilal@test.pk",
     "phone": "03331234567",
-    "passwordHash": "$2b$10$syDxBrt8boi4RSdQSjuAGuDKeizRc6D4m0X8o7Z1wiOnQ9WhmWBh2",
+    "passwordHash": "$2b$10$TTj6vtonMGo67P7w0WYiEe2Waz/W./ObNDm5OZSQXcXlJ9N8IfBe2",
     "role": "customer",
     "createdAt": {
-      "$date": "2026-12-02T10:27:18.936Z"
+      "$date": "2026-12-02T11:38:59.886Z"
     },
     "__v": 0
   }

@@ -125,6 +125,10 @@ npm run dev                     # http://localhost:3000
 | `JWT_SECRET` | yes | Long random string for signing login tokens: `node -e "console.log(require('crypto').randomBytes(48).toString('hex'))"` |
 | `NEXT_PUBLIC_APP_URL` | optional | Public site URL, used in WhatsApp tracking links and metadata. On Vercel the request host is used if this is missing. |
 
+**Troubleshooting:** if you see `queryTxt ETIMEOUT`, your network is blocking the DNS lookup that
+`mongodb+srv://` addresses need. Use a different network, or use the standard `mongodb://host1,host2,host3/...`
+connection string from Atlas (Connect → Drivers → an older Node.js driver version).
+
 ### Scripts
 
 | Command | What it does |

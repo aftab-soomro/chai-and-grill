@@ -1,7 +1,6 @@
 import Link from "next/link";
 import RefreshButton from "@/components/admin/RefreshButton";
 import CountUp from "@/components/fx/CountUp";
-import Reveal from "@/components/fx/Reveal";
 import StatusBadge, { PaymentBadge } from "@/components/StatusBadge";
 import { getDashboardStats } from "@/lib/stats";
 import { STATUS_LABELS } from "@/lib/constants";
@@ -86,13 +85,10 @@ export default async function AdminDashboardPage() {
                     <span className="shrink-0 text-chai-600">{item.quantity} sold</span>
                   </div>
                   <div className="mt-1.5 h-2 overflow-hidden rounded-full bg-cream-200" aria-hidden="true">
-                    <Reveal
-                      delay={index * 120}
-                      className="h-full origin-left rounded-full bg-linear-to-r from-grill-400 to-grill-500"
-                      style={{ width: `${Math.round((item.quantity / maxQuantity) * 100)}%` }}
-                    >
-                      {null}
-                    </Reveal>
+                    <div
+                      className="h-full origin-left animate-grow-x rounded-full bg-linear-to-r from-grill-400 to-grill-500"
+                      style={{ width: `${Math.round((item.quantity / maxQuantity) * 100)}%`, animationDelay: `${index * 120}ms` }}
+                    />
                   </div>
                   <p className="mt-1 text-xs text-chai-500">{formatPrice(item.revenue)} in sales</p>
                 </li>
