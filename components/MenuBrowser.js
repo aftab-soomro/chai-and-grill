@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import MenuItemCard from "@/components/MenuItemCard";
+import Reveal from "@/components/fx/Reveal";
 import EmptyState from "@/components/EmptyState";
 import { MenuGridSkeleton } from "@/components/Skeletons";
 import { api } from "@/lib/fetcher";
@@ -67,7 +68,7 @@ export default function MenuBrowser({ categories, initialItems, initialCategory,
   return (
     <div>
       {/* Sticky filter bar */}
-      <div className="sticky top-16 z-30 -mx-4 border-b border-chai-100 bg-cream-100/95 px-4 py-3 backdrop-blur-md sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8">
+      <div className="glass sticky top-16 z-30 -mx-4 rounded-b-3xl border-t-0 px-4 py-3 sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8">
         <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
           <div className="relative lg:order-2 lg:w-72 lg:shrink-0">
             <label htmlFor="menu-search" className="sr-only">Search the menu</label>
@@ -102,10 +103,10 @@ export default function MenuBrowser({ categories, initialItems, initialCategory,
                   type="button"
                   aria-pressed={active}
                   onClick={() => setCategory(c.slug)}
-                  className={`shrink-0 rounded-full px-4 py-2 text-sm font-semibold transition ${
+                  className={`shrink-0 rounded-full px-4 py-2 text-sm font-semibold transition-all duration-300 ${
                     active
-                      ? "bg-chai-900 text-cream-50 shadow-sm"
-                      : "bg-white text-chai-700 ring-1 ring-chai-100 hover:ring-chai-300"
+                      ? "scale-105 bg-chai-950 text-grill-400 shadow-[0_8px_20px_-8px_rgb(10_10_10/0.6)]"
+                      : "bg-white/70 text-chai-700 ring-1 ring-white hover:-translate-y-0.5 hover:bg-grill-100 hover:ring-grill-300"
                   }`}
                 >
                   {c.name}
@@ -151,8 +152,10 @@ export default function MenuBrowser({ categories, initialItems, initialCategory,
                   {section.name}
                 </h2>
                 <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-                  {section.items.map((item) => (
-                    <MenuItemCard key={item.id} item={item} />
+                  {section.items.map((item, index) => (
+                    <Reveal key={item.id} delay={(index % 4) * 90} className="h-full">
+                      <MenuItemCard item={item} />
+                    </Reveal>
                   ))}
                 </div>
               </section>
@@ -160,8 +163,10 @@ export default function MenuBrowser({ categories, initialItems, initialCategory,
           </div>
         ) : (
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {items.map((item) => (
-              <MenuItemCard key={item.id} item={item} />
+            {items.map((item, index) => (
+              <Reveal key={item.id} delay={(index % 4) * 90} className="h-full">
+                <MenuItemCard item={item} />
+              </Reveal>
             ))}
           </div>
         )}

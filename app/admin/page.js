@@ -1,5 +1,7 @@
 import Link from "next/link";
 import RefreshButton from "@/components/admin/RefreshButton";
+import CountUp from "@/components/fx/CountUp";
+import Reveal from "@/components/fx/Reveal";
 import StatusBadge, { PaymentBadge } from "@/components/StatusBadge";
 import { getDashboardStats } from "@/lib/stats";
 import { STATUS_LABELS } from "@/lib/constants";
@@ -10,7 +12,8 @@ export const metadata = { title: "Dashboard" };
 
 function StatCard({ icon: Icon, label, value, note, accent }) {
   return (
-    <div className="card p-5">
+    <div className="card group relative overflow-hidden p-5 transition duration-300 hover:-translate-y-1 hover:shadow-lift">
+      <div aria-hidden="true" className="pointer-events-none absolute -top-12 -right-12 h-32 w-32 rounded-full bg-grill-400/20 blur-2xl transition duration-500 group-hover:scale-150" />
       <div className="flex items-center justify-between gap-3">
         <p className="text-sm font-semibold text-chai-600">{label}</p>
         <span className={`grid h-10 w-10 place-items-center rounded-xl ${accent}`}>
@@ -43,21 +46,21 @@ export default async function AdminDashboardPage() {
         <StatCard
           icon={ReceiptIcon}
           label="Today's orders"
-          value={stats.todayOrders}
+          value={<CountUp value={stats.todayOrders} />}
           note={stats.todayCancelled ? `${stats.todayCancelled} cancelled` : "Since midnight (PKT)"}
           accent="bg-sky-100 text-sky-800"
         />
         <StatCard
           icon={CashIcon}
           label="Today's revenue"
-          value={formatPrice(stats.todayRevenue)}
+          value={<CountUp value={stats.todayRevenue} format="price" />}
           note="Excludes cancelled orders"
           accent="bg-emerald-100 text-emerald-800"
         />
         <StatCard
           icon={BellIcon}
           label="Pending orders"
-          value={stats.pendingOrders}
+          value={<CountUp value={stats.pendingOrders} />}
           note={Object.entries(stats.pendingByStatus)
             .map(([status, count]) => `${count} ${STATUS_LABELS[status].toLowerCase()}`)
             .join(" · ")}
@@ -68,7 +71,7 @@ export default async function AdminDashboardPage() {
       <div className="grid items-start gap-6 lg:grid-cols-[360px_1fr]">
         <section className="card p-6" aria-labelledby="top-items-title">
           <h2 id="top-items-title" className="flex items-center gap-2 text-lg font-bold">
-            <FlameIcon className="h-5 w-5 text-grill-600" /> Top 5 selling items
+            <FlameIcon className="h-5 w-5 text-grill-700" /> Top 5 selling items
           </h2>
           {stats.topItems.length === 0 ? (
             <p className="mt-4 text-sm text-chai-500">No sales yet.</p>
@@ -83,10 +86,13 @@ export default async function AdminDashboardPage() {
                     <span className="shrink-0 text-chai-600">{item.quantity} sold</span>
                   </div>
                   <div className="mt-1.5 h-2 overflow-hidden rounded-full bg-cream-200" aria-hidden="true">
-                    <div
-                      className="h-full rounded-full bg-grill-500"
+                    <Reveal
+                      delay={index * 120}
+                      className="h-full origin-left rounded-full bg-linear-to-r from-grill-400 to-grill-500"
                       style={{ width: `${Math.round((item.quantity / maxQuantity) * 100)}%` }}
-                    />
+                    >
+                      {null}
+                    </Reveal>
                   </div>
                   <p className="mt-1 text-xs text-chai-500">{formatPrice(item.revenue)} in sales</p>
                 </li>

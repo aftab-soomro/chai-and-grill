@@ -52,7 +52,7 @@ export default function PaymentPanel({ order }) {
         </div>
 
         <div className="p-6">
-          <div className="rounded-2xl bg-linear-to-br from-grill-600 to-grill-800 p-5 text-white shadow-card" aria-hidden="true">
+          <div className="rounded-2xl bg-linear-to-br from-chai-800 to-chai-950 p-5 text-white shadow-card" aria-hidden="true">
             <div className="flex items-center justify-between text-xs font-bold tracking-widest uppercase opacity-90">
               <span>Demo card</span>
               <span>Chai &amp; Grill Pay</span>

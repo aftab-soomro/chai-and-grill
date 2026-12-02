@@ -4,6 +4,8 @@ import Providers from "@/components/Providers";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import MobileCartBar from "@/components/MobileCartBar";
+import Ripple from "@/components/fx/Ripple";
+import ScrollChrome from "@/components/fx/ScrollChrome";
 import { getCurrentUser } from "@/lib/auth";
 import { DEFAULT_SETTINGS, getSettings } from "@/lib/settings";
 
@@ -51,8 +53,19 @@ export default async function RootLayout({ children }) {
   const { user, settings } = await loadShellData();
 
   return (
-    <html lang="en" className={`${body.variable} ${heading.variable}`}>
+    // suppressHydrationWarning: the tiny script below adds a "js" class to <html> before React loads
+    // (scroll-reveal animations only hide content when JavaScript is actually running).
+    <html lang="en" className={`${body.variable} ${heading.variable}`} suppressHydrationWarning>
       <body className="flex min-h-screen flex-col font-sans">
+        <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
+        {/* Slowly drifting golden light behind every page — the glass panels blur this */}
+        <div className="aurora" aria-hidden="true">
+          <span />
+          <span />
+          <span />
+        </div>
+        <ScrollChrome />
+        <Ripple />
         <a
           href="#main"
           className="sr-only z-50 rounded-full bg-chai-900 px-4 py-2 text-cream-50 focus:not-sr-only focus:fixed focus:top-3 focus:left-3"

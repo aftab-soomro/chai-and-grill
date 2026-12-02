@@ -30,7 +30,7 @@ export default function OrderStepper({ status, statusHistory }) {
         const circle = cancelled && step === "CANCELLED"
           ? "bg-red-600 text-white"
           : reached
-            ? "bg-grill-600 text-white"
+            ? "bg-grill-500 text-chai-950"
             : "bg-chai-100 text-chai-400";
 
         return (
@@ -43,7 +43,13 @@ export default function OrderStepper({ status, statusHistory }) {
               <span
                 aria-hidden="true"
                 className={`absolute top-10 left-[19px] h-[calc(100%-2.5rem)] w-0.5 sm:top-5 sm:left-[calc(50%+1.25rem)] sm:h-0.5 sm:w-[calc(100%-2.5rem)] ${
-                  nextReached ? (cancelled && steps[index + 1] === "CANCELLED" ? "bg-red-300" : "bg-grill-500") : "bg-chai-100"
+                  nextReached
+                    ? cancelled && steps[index + 1] === "CANCELLED"
+                      ? "bg-red-300"
+                      : "bg-grill-500"
+                    : isCurrent
+                      ? "connector-live"
+                      : "bg-chai-100"
                 }`}
               />
             )}

@@ -14,8 +14,17 @@ export default function Logo({ inverted = false, size = 44 }) {
         priority
         className={`rounded-xl shadow-sm ring-1 ${inverted ? "ring-chai-700" : "ring-chai-900/20"}`}
       />
-      <span className={`font-display text-xl font-semibold tracking-tight ${inverted ? "text-cream-50" : "text-chai-900"}`}>
-        Chai <span className={inverted ? "text-grill-400" : "text-grill-600"}>&amp;</span> Grill
+      <span className="leading-none">
+        <span className={`block font-display text-xl font-semibold tracking-tight ${inverted ? "text-white" : "text-chai-950"}`}>
+          Chai <span className={inverted ? "text-grill-400" : "text-grill-700"}>&amp;</span> Grill
+        </span>
+        <span
+          className={`mt-1 inline-block rounded px-1.5 py-0.5 text-[10px] font-extrabold tracking-[0.18em] uppercase ${
+            inverted ? "bg-grill-500 text-chai-950" : "bg-chai-950 text-grill-400"
+          }`}
+        >
+          Express Kitchen
+        </span>
       </span>
     </span>
   );

@@ -32,9 +32,9 @@ export default function Modal({ open, title, onClose, children, wide = false }) 
         aria-modal="true"
         aria-labelledby="modal-title"
         onClick={(event) => event.stopPropagation()}
-        className={`max-h-[92vh] w-full animate-fade-up overflow-y-auto rounded-t-3xl bg-white shadow-lift sm:rounded-3xl ${wide ? "sm:max-w-2xl" : "sm:max-w-lg"}`}
+        className={`max-h-[92vh] w-full animate-fade-up overflow-y-auto glass-strong rounded-t-3xl sm:rounded-3xl ${wide ? "sm:max-w-2xl" : "sm:max-w-lg"}`}
       >
-        <div className="sticky top-0 z-10 flex items-center justify-between border-b border-chai-100 bg-white px-6 py-4">
+        <div className="sticky top-0 z-10 flex items-center justify-between border-b border-white/60 bg-white/60 px-6 py-4 backdrop-blur-xl">
           <h2 id="modal-title" className="text-lg font-bold text-chai-900">{title}</h2>
           <button type="button" onClick={onClose} className="rounded-full p-2 text-chai-500 hover:bg-chai-50">
             <XIcon className="h-5 w-5" />

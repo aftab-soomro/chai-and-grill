@@ -43,14 +43,16 @@ export default function HeaderNav({ user, isOpen }) {
   const cartButton = (
     <Link
       href="/cart"
-      className="relative grid h-11 w-11 place-items-center rounded-full bg-white text-chai-900 shadow-sm ring-1 ring-chai-100 transition hover:ring-chai-300"
+      data-cart-target
+      className="relative grid h-11 w-11 place-items-center rounded-full bg-white/80 text-chai-900 shadow-sm ring-1 ring-white transition hover:-translate-y-0.5 hover:bg-grill-500 hover:ring-grill-400"
     >
       <BagIcon className="h-5 w-5" />
       <span className="sr-only">Cart, {cart.itemCount} items</span>
       {cart.itemCount > 0 && (
         <span
           aria-hidden="true"
-          className="absolute -top-1 -right-1 grid h-5 min-w-5 place-items-center rounded-full bg-grill-600 px-1 text-[11px] font-bold text-white ring-2 ring-cream-100"
+          key={cart.itemCount}
+          className="absolute -top-1 -right-1 grid h-5 min-w-5 animate-bump place-items-center rounded-full bg-chai-950 px-1 text-[11px] font-bold text-grill-400 ring-2 ring-white"
         >
           {cart.itemCount}
         </span>
@@ -116,7 +118,7 @@ export default function HeaderNav({ user, isOpen }) {
       </div>
 
       {menuOpen && (
-        <div id="mobile-menu" className="absolute inset-x-0 top-16 border-b border-chai-100 bg-cream-50 shadow-lift md:hidden">
+        <div id="mobile-menu" className="glass-strong absolute inset-x-0 top-16 animate-fade-up rounded-b-3xl md:hidden">
           <nav aria-label="Mobile" className="container-page flex flex-col gap-1 py-4">
             <div className="pb-2">
               <OpenBadge isOpen={isOpen} />

@@ -7,9 +7,9 @@ import { AlertIcon, CheckCircleIcon, InfoIcon, XIcon } from "@/components/icons"
 const ToastContext = createContext(null);
 
 const STYLES = {
-  success: { icon: CheckCircleIcon, className: "border-emerald-200 bg-white text-chai-900", iconClass: "text-emerald-600" },
-  error: { icon: AlertIcon, className: "border-red-200 bg-white text-chai-900", iconClass: "text-red-600" },
-  info: { icon: InfoIcon, className: "border-chai-200 bg-white text-chai-900", iconClass: "text-grill-600" },
+  success: { icon: CheckCircleIcon, className: "text-chai-900", iconClass: "text-emerald-600", bar: "bg-emerald-500" },
+  error: { icon: AlertIcon, className: "text-chai-900", iconClass: "text-red-600", bar: "bg-red-500" },
+  info: { icon: InfoIcon, className: "text-chai-900", iconClass: "text-grill-700", bar: "bg-grill-500" },
 };
 
 // Simple toast notifications: toast.success("Saved"), toast.error("Oops"), toast.info("FYI").
@@ -25,8 +25,9 @@ export function ToastProvider({ children }) {
     (type, message, options = {}) => {
       nextId.current += 1;
       const id = nextId.current;
-      setToasts((list) => [...list.slice(-2), { id, type, message, action: options.action }]);
-      setTimeout(() => dismiss(id), options.duration ?? (type === "error" ? 5000 : 3500));
+      const duration = options.duration ?? (type === "error" ? 5000 : 3500);
+      setToasts((list) => [...list.slice(-2), { id, type, message, action: options.action, duration }]);
+      setTimeout(() => dismiss(id), duration);
     },
     [dismiss]
   );
@@ -54,9 +55,15 @@ export function ToastProvider({ children }) {
             <div
               key={item.id}
               role={item.type === "error" ? "alert" : "status"}
-              className={`pointer-events-auto flex w-full max-w-sm animate-toast-in items-start gap-3 rounded-2xl border p-4 shadow-lift ${style.className}`}
+              className={`glass-strong pointer-events-auto relative flex w-full max-w-sm animate-toast-in items-start gap-3 overflow-hidden rounded-2xl p-4 ${style.className}`}
             >
               <Icon className={`mt-0.5 h-5 w-5 shrink-0 ${style.iconClass}`} />
+              {/* shrinking bar shows how long until the toast closes itself */}
+              <span
+                aria-hidden="true"
+                className={`toast-progress absolute inset-x-0 bottom-0 h-1 ${style.bar}`}
+                style={{ animationDuration: `${item.duration}ms` }}
+              />
               <div className="min-w-0 flex-1 text-sm">
                 <p className="font-medium">{item.message}</p>
                 {item.action && (
