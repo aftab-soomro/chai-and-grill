@@ -17,14 +17,26 @@ function toFormState(item, categories) {
     isPopular: item?.isPopular ?? false,
     isDeal: item?.isDeal ?? false,
     dealIncludes: (item?.dealIncludes ?? []).join("\n"),
+    variants: (item?.variants ?? []).map((variant) => ({ name: variant.name, price: String(variant.price) })),
   };
 }
+
+const PIZZA_SIZES = ["Small", "Regular", "Large", "Regular Kabab Stuffed", "Large Kabab Stuffed"];
 
 function validate(form) {
   const errors = {};
   if (form.name.trim().length < 2) errors.name = "Name is too short.";
   if (!form.category) errors.category = "Choose a category.";
-  if (!/^\d+$/.test(form.price) || Number(form.price) < 1) errors.price = "Enter a whole number of rupees (at least 1).";
+  if (form.variants.length > 0) {
+    const names = form.variants.map((variant) => variant.name.trim().toLowerCase());
+    if (names.some((name) => !name)) errors.variants = "Every size needs a name.";
+    else if (new Set(names).size !== names.length) errors.variants = "Each size must have a different name.";
+    else if (form.variants.some((variant) => !/^\d+$/.test(variant.price) || Number(variant.price) < 1)) {
+      errors.variants = "Every size needs a price of at least Rs 1.";
+    }
+  } else if (!/^\d+$/.test(form.price) || Number(form.price) < 1) {
+    errors.price = "Enter a whole number of rupees (at least 1).";
+  }
   if (form.stock !== "" && !/^\d+$/.test(form.stock)) errors.stock = "Stock must be a whole number, or empty for unlimited.";
   if (form.image && !/^https:\/\/\S+$/.test(form.image.trim())) errors.image = "Image URL must start with https://";
   if (form.description.length > 300) errors.description = "Keep the description under 300 characters.";
@@ -51,10 +63,13 @@ export default function MenuItemForm({ item, categories, onSaved, onCancel }) {
     setErrors(found);
     if (Object.keys(found).length > 0) return;
 
+    const variants = form.variants.map((variant) => ({ name: variant.name.trim(), price: Number(variant.price) }));
     const payload = {
       name: form.name.trim(),
       category: form.category,
-      price: Number(form.price),
+      // With sizes, the item's price is the cheapest size (the server does the same).
+      price: variants.length > 0 ? Math.min(...variants.map((variant) => variant.price)) : Number(form.price),
+      variants,
       description: form.description.trim(),
       image: form.image.trim(),
       stock: form.stock === "" ? null : Number(form.stock),
@@ -78,6 +93,23 @@ export default function MenuItemForm({ item, categories, onSaved, onCancel }) {
     }
   }
 
+  function updateVariant(index, field, value) {
+    setForm((current) => ({
+      ...current,
+      variants: current.variants.map((variant, i) => (i === index ? { ...variant, [field]: value } : variant)),
+    }));
+    setErrors((current) => ({ ...current, variants: undefined }));
+  }
+
+  function addVariant(name = "") {
+    setForm((current) => ({ ...current, variants: [...current.variants, { name, price: "" }] }));
+  }
+
+  function removeVariant(index) {
+    setForm((current) => ({ ...current, variants: current.variants.filter((_, i) => i !== index) }));
+  }
+
+  const hasSizes = form.variants.length > 0;
   const inputClass = (name) => `input ${errors[name] ? "input-error" : ""}`;
   const error = (name) => errors[name] && <p className="field-error">{errors[name]}</p>;
 
@@ -106,9 +138,60 @@ export default function MenuItemForm({ item, categories, onSaved, onCancel }) {
         </div>
         <div>
           <label htmlFor="item-price" className="label">Price (Rs)</label>
-          <input id="item-price" className={inputClass("price")} value={form.price} onChange={(e) => update("price", e.target.value.replace(/\D/g, ""))} inputMode="numeric" placeholder="e.g. 650" />
+          {hasSizes ? (
+            <p className="rounded-xl bg-cream-100 px-4 py-2.5 text-sm text-chai-600">Set by sizes below (lowest size price)</p>
+          ) : (
+            <input id="item-price" className={inputClass("price")} value={form.price} onChange={(e) => update("price", e.target.value.replace(/\D/g, ""))} inputMode="numeric" placeholder="e.g. 650" />
+          )}
           {error("price")}
         </div>
+        <fieldset className="rounded-2xl border border-chai-100 p-4 sm:col-span-2">
+          <legend className="px-1 text-sm font-semibold text-chai-800">
+            Sizes <span className="font-normal text-chai-500">(optional — e.g. pizza sizes, each with its own price)</span>
+          </legend>
+          {form.variants.length > 0 && (
+            <ul className="space-y-2">
+              {form.variants.map((variant, index) => (
+                <li key={index} className="flex gap-2">
+                  <label htmlFor={`variant-name-${index}`} className="sr-only">Size name</label>
+                  <input
+                    id={`variant-name-${index}`}
+                    className="input flex-1"
+                    value={variant.name}
+                    onChange={(e) => updateVariant(index, "name", e.target.value)}
+                    placeholder="e.g. Large"
+                    maxLength={40}
+                  />
+                  <label htmlFor={`variant-price-${index}`} className="sr-only">Price for {variant.name || "this size"}</label>
+                  <input
+                    id={`variant-price-${index}`}
+                    className="input w-28"
+                    value={variant.price}
+                    onChange={(e) => updateVariant(index, "price", e.target.value.replace(/\D/g, ""))}
+                    inputMode="numeric"
+                    placeholder="Rs"
+                  />
+                  <button type="button" onClick={() => removeVariant(index)} className="btn btn-ghost btn-sm text-red-700">
+                    Remove<span className="sr-only"> size {variant.name}</span>
+                  </button>
+                </li>
+              ))}
+            </ul>
+          )}
+          {errors.variants && <p className="field-error">{errors.variants}</p>}
+          <div className="mt-3 flex flex-wrap gap-2">
+            <button type="button" onClick={() => addVariant()} className="btn btn-outline btn-sm">+ Add size</button>
+            {form.variants.length === 0 && (
+              <button
+                type="button"
+                onClick={() => setForm((current) => ({ ...current, variants: PIZZA_SIZES.map((name) => ({ name, price: "" })) }))}
+                className="btn btn-ghost btn-sm"
+              >
+                Use pizza sizes
+              </button>
+            )}
+          </div>
+        </fieldset>
         <div className="sm:col-span-2">
           <label htmlFor="item-description" className="label">Description</label>
           <textarea id="item-description" rows={2} className={inputClass("description")} value={form.description} onChange={(e) => update("description", e.target.value)} maxLength={300} />

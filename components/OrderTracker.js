@@ -8,7 +8,7 @@ import StatusBadge, { PaymentBadge } from "@/components/StatusBadge";
 import { useToast } from "@/components/ToastProvider";
 import { api } from "@/lib/fetcher";
 import { FINAL_STATUSES, STATUS_LABELS, TRACKING_POLL_MS } from "@/lib/constants";
-import { formatDateTime, formatPrice, formatTime } from "@/lib/utils";
+import { formatDateTime, formatPrice, formatTime, itemLabel } from "@/lib/utils";
 import { AlertIcon, MapPinIcon, PhoneIcon } from "@/components/icons";
 
 const STATUS_MESSAGES = {
@@ -147,8 +147,8 @@ export default function OrderTracker({ initialOrder, isOwner, restaurantPhone })
         <p className="mt-1 text-xs text-chai-500">Placed {formatDateTime(order.createdAt)}</p>
         <ul className="mt-4 space-y-2 text-sm">
           {order.items.map((item) => (
-            <li key={`${item.menuItemId}-${item.name}`} className="flex justify-between gap-3">
-              <span className="text-chai-700">{item.quantity} × {item.name}</span>
+            <li key={`${item.menuItemId}-${item.variantName}-${item.name}`} className="flex justify-between gap-3">
+              <span className="text-chai-700">{item.quantity} × {itemLabel(item.name, item.variantName)}</span>
               <span className="shrink-0 font-semibold">{formatPrice(item.lineTotal)}</span>
             </li>
           ))}

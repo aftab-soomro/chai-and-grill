@@ -3,6 +3,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
 import { usePathname, useRouter } from "next/navigation";
 import { api } from "@/lib/fetcher";
+import { itemLabel } from "@/lib/utils";
 import { useToast } from "@/components/ToastProvider";
 
 const CartContext = createContext(null);
@@ -76,17 +77,18 @@ export function CartProvider({ user, children }) {
     [toast]
   );
 
+  // Every cart line is identified by item + size, e.g. "<id>:Large" ("<id>:" when there are no sizes).
   const addItem = useCallback(
-    async (item, quantity = 1) => {
+    async (item, quantity = 1, variantName = "") => {
       if (!userId) {
         toast.info("Please log in or create an account to start your order.");
         router.push(`/login?next=${encodeURIComponent(pathname || "/menu")}`);
         return false;
       }
       return run(
-        item.id,
-        () => api("/api/cart", { method: "POST", body: { menuItemId: item.id, quantity } }),
-        `${item.name} added to your cart`,
+        `${item.id}:${variantName}`,
+        () => api("/api/cart", { method: "POST", body: { menuItemId: item.id, variantName, quantity } }),
+        `${itemLabel(item.name, variantName)} added to your cart`,
         pathname === "/cart" ? undefined : { label: "View cart", href: "/cart" }
       );
     },
@@ -94,17 +96,23 @@ export function CartProvider({ user, children }) {
   );
 
   const updateQuantity = useCallback(
-    (menuItemId, quantity) =>
-      run(menuItemId, () => api("/api/cart", { method: "PATCH", body: { menuItemId, quantity } })),
+    (menuItemId, variantName, quantity) =>
+      run(`${menuItemId}:${variantName}`, () =>
+        api("/api/cart", { method: "PATCH", body: { menuItemId, variantName, quantity } })
+      ),
     [run]
   );
 
   const removeItem = useCallback(
-    (menuItemId, name) =>
+    (menuItemId, variantName, label) =>
       run(
-        menuItemId,
-        () => api(`/api/cart?menuItemId=${encodeURIComponent(menuItemId)}`, { method: "DELETE" }),
-        name ? `${name} removed from your cart` : undefined
+        `${menuItemId}:${variantName}`,
+        () =>
+          api(
+            `/api/cart?menuItemId=${encodeURIComponent(menuItemId)}&variantName=${encodeURIComponent(variantName)}`,
+            { method: "DELETE" }
+          ),
+        label ? `${label} removed from your cart` : undefined
       ),
     [run]
   );

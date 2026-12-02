@@ -4,6 +4,8 @@ import { MAX_QTY_PER_ITEM } from "../lib/constants.js";
 const cartItemSchema = new mongoose.Schema(
   {
     menuItem: { type: mongoose.Schema.Types.ObjectId, ref: "MenuItem", required: true },
+    // Chosen size ("" for items without sizes). The same item in two sizes = two separate lines.
+    variantName: { type: String, trim: true, default: "" },
     quantity: { type: Number, required: true, min: 1, max: MAX_QTY_PER_ITEM },
   },
   { _id: false }

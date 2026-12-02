@@ -7,7 +7,8 @@ const orderItemSchema = new mongoose.Schema(
   {
     menuItem: { type: mongoose.Schema.Types.ObjectId, ref: "MenuItem" },
     name: { type: String, required: true },
-    price: { type: Number, required: true, min: 0 },
+    variantName: { type: String, default: "" }, // size snapshot, e.g. "Large" ("" = no sizes)
+    price: { type: Number, required: true, min: 0 }, // price of that size at checkout
     quantity: { type: Number, required: true, min: 1 },
   },
   { _id: false }

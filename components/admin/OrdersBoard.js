@@ -7,7 +7,7 @@ import { PaymentBadge } from "@/components/StatusBadge";
 import { useToast } from "@/components/ToastProvider";
 import { api } from "@/lib/fetcher";
 import { BOARD_POLL_MS, NEXT_STATUS_ACTIONS, STATUS_FLOW, STATUS_LABELS } from "@/lib/constants";
-import { formatPrice, formatTime, timeAgo } from "@/lib/utils";
+import { formatPrice, formatTime, itemLabel, timeAgo } from "@/lib/utils";
 import { AlertIcon, ArrowRightIcon, MapPinIcon, PhoneIcon, RefreshIcon, Spinner } from "@/components/icons";
 
 const COLUMNS = [
@@ -204,7 +204,7 @@ function OrderCard({ order, isNew, busy, disabled, onAdvance, onCancel, onSeen }
         <div className="min-w-0">
           <p className="flex flex-wrap items-center gap-x-2 gap-y-1 font-extrabold whitespace-nowrap text-chai-900">
             {order.orderNumber}
-            {isNew && <span className="rounded-full bg-grill-600 px-2 py-0.5 text-[10px] font-bold tracking-wide text-white uppercase">New</span>}
+            {isNew && <span className="rounded-full bg-grill-500 px-2 py-0.5 text-[10px] font-bold tracking-wide text-chai-950 uppercase">New</span>}
           </p>
           <p className="text-xs text-chai-500">
             {formatTime(order.createdAt)} · {timeAgo(order.createdAt)}
@@ -215,8 +215,8 @@ function OrderCard({ order, isNew, busy, disabled, onAdvance, onCancel, onSeen }
 
       <ul className="mt-3 space-y-0.5 text-sm text-chai-800">
         {order.items.map((item) => (
-          <li key={`${item.menuItemId}-${item.name}`}>
-            <span className="font-bold">{item.quantity}×</span> {item.name}
+          <li key={`${item.menuItemId}-${item.variantName}-${item.name}`}>
+            <span className="font-bold">{item.quantity}×</span> {itemLabel(item.name, item.variantName)}
           </li>
         ))}
       </ul>

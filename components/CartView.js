@@ -9,7 +9,7 @@ import FoodImage from "@/components/FoodImage";
 import OrderSummary from "@/components/OrderSummary";
 import { ListSkeleton } from "@/components/Skeletons";
 import { MAX_QTY_PER_ITEM } from "@/lib/constants";
-import { formatPrice } from "@/lib/utils";
+import { formatPrice, itemLabel } from "@/lib/utils";
 import { AlertIcon, ArrowRightIcon, BagIcon, LockIcon, MinusIcon, PlusIcon, Spinner, TrashIcon } from "@/components/icons";
 
 export default function CartView() {
@@ -48,9 +48,9 @@ export default function CartView() {
 
         <ul className="card divide-y divide-chai-100">
           {cart.items.map((line) => {
-            const busy = Boolean(pending[line.menuItemId]);
+            const busy = Boolean(pending[line.key]);
             return (
-              <li key={line.menuItemId} className="flex gap-4 p-4 sm:p-5">
+              <li key={line.key} className="flex gap-4 p-4 sm:p-5">
                 <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-2xl bg-cream-200 sm:h-24 sm:w-24">
                   <FoodImage src={line.image} alt={line.name} sizes="96px" />
                 </div>
@@ -58,6 +58,11 @@ export default function CartView() {
                   <div className="flex items-start justify-between gap-3">
                     <div className="min-w-0">
                       <h3 className="font-bold text-chai-900">{line.name}</h3>
+                      {line.variantName && (
+                        <span className="mt-1 inline-block rounded-full bg-grill-100 px-2.5 py-0.5 text-xs font-bold text-chai-900">
+                          Size: {line.variantName}
+                        </span>
+                      )}
                       <p className="text-sm text-chai-600">{formatPrice(line.price)} each</p>
                     </div>
                     <p className="shrink-0 font-extrabold text-chai-900">{formatPrice(line.lineTotal)}</p>
@@ -74,11 +79,11 @@ export default function CartView() {
                       <button
                         type="button"
                         disabled={busy || line.quantity <= 1}
-                        onClick={() => updateQuantity(line.menuItemId, line.quantity - 1)}
+                        onClick={() => updateQuantity(line.menuItemId, line.variantName, line.quantity - 1)}
                         className="grid h-8 w-8 place-items-center rounded-full text-chai-800 hover:bg-white disabled:opacity-40"
                       >
                         <MinusIcon className="h-4 w-4" />
-                        <span className="sr-only">Decrease quantity of {line.name}</span>
+                        <span className="sr-only">Decrease quantity of {itemLabel(line.name, line.variantName)}</span>
                       </button>
                       <span className="min-w-8 text-center text-sm font-bold" aria-live="polite">
                         {busy ? <Spinner className="mx-auto h-4 w-4" /> : line.quantity}
@@ -86,17 +91,17 @@ export default function CartView() {
                       <button
                         type="button"
                         disabled={busy || line.quantity >= MAX_QTY_PER_ITEM}
-                        onClick={() => updateQuantity(line.menuItemId, line.quantity + 1)}
+                        onClick={() => updateQuantity(line.menuItemId, line.variantName, line.quantity + 1)}
                         className="grid h-8 w-8 place-items-center rounded-full text-chai-800 hover:bg-white disabled:opacity-40"
                       >
                         <PlusIcon className="h-4 w-4" />
-                        <span className="sr-only">Increase quantity of {line.name}</span>
+                        <span className="sr-only">Increase quantity of {itemLabel(line.name, line.variantName)}</span>
                       </button>
                     </div>
                     <button
                       type="button"
                       disabled={busy}
-                      onClick={() => removeItem(line.menuItemId, line.name)}
+                      onClick={() => removeItem(line.menuItemId, line.variantName, itemLabel(line.name, line.variantName))}
                       className="btn btn-ghost btn-sm text-red-700"
                     >
                       <TrashIcon className="h-4 w-4" /> Remove

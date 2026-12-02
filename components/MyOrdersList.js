@@ -9,7 +9,7 @@ import EmptyState from "@/components/EmptyState";
 import StatusBadge, { PaymentBadge } from "@/components/StatusBadge";
 import { api } from "@/lib/fetcher";
 import { ACTIVE_STATUSES } from "@/lib/constants";
-import { formatDateTime, formatPrice } from "@/lib/utils";
+import { formatDateTime, formatPrice, itemLabel } from "@/lib/utils";
 import { ArrowRightIcon, ReceiptIcon, RefreshIcon, Spinner } from "@/components/icons";
 
 export default function MyOrdersList({ initialOrders }) {
@@ -63,7 +63,7 @@ export default function MyOrdersList({ initialOrders }) {
       <ul className="space-y-4">
         {orders.map((order) => {
           const active = ACTIVE_STATUSES.includes(order.status);
-          const summary = order.items.map((item) => `${item.quantity} × ${item.name}`).join(", ");
+          const summary = order.items.map((item) => `${item.quantity} × ${itemLabel(item.name, item.variantName)}`).join(", ");
           return (
             <li key={order.id} className={`card p-5 sm:p-6 ${active ? "ring-2 ring-grill-200" : ""}`}>
               <div className="flex flex-wrap items-start justify-between gap-3">

@@ -1,6 +1,6 @@
 // npm run seed
 // Clears the database and fills it with realistic demo data:
-// categories, 38 menu items (incl. 4 deals), demo users, settings and 8 sample orders.
+// categories (incl. Pizza, Veggie Special, Extras), menu items with pizza sizes, deals, demo users, settings and 8 sample orders.
 import "./load-env.js";
 import mongoose from "mongoose";
 import bcrypt from "bcryptjs";

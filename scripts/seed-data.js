@@ -4,13 +4,27 @@
 const photo = (id) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=800&q=80`;
 
 export const SETTINGS = {
-  restaurantName: "Chai & Grill",
-  phone: "03001112233",
-  whatsappNumber: "923001112233",
+  restaurantName: "Chai & Grill — Express Kitchen",
+  tagline: "We Serve Passion",
+  phone: "03074266555",
+  // WhatsApp order confirmations go here (Branch 1 delivery line). Change it in Admin → Settings.
+  whatsappNumber: "923074266555",
   deliveryCharge: 150,
   freeDeliveryAbove: 2000,
   isOpen: true,
   openingHours: "Every day, 7:00 AM – 2:00 AM",
+  branches: [
+    {
+      name: "Branch 1",
+      address: "100 Feet Road, Near IBA University, Sukkur",
+      phones: ["0307-4266555"],
+    },
+    {
+      name: "Branch 2",
+      address: "Mezzanine Floor, Dolphin Tower, Minara Road, Sukkur",
+      phones: ["0308-4266555", "071-5623064"],
+    },
+  ],
 };
 
 // Plain passwords live ONLY here; the database stores bcrypt hashes.
@@ -50,12 +64,137 @@ export const USERS = [
 ];
 
 export const CATEGORIES = [
+  { name: "Pizza", sortOrder: 0 },
   { name: "Chai & Drinks", sortOrder: 1 },
   { name: "Paratha & Breakfast", sortOrder: 2 },
   { name: "BBQ & Grill", sortOrder: 3 },
   { name: "Karahi & Handi", sortOrder: 4 },
   { name: "Rolls & Burgers", sortOrder: 5 },
   { name: "Deals", sortOrder: 6 },
+  { name: "Veggie Special", sortOrder: 7 },
+  { name: "Extras", sortOrder: 8 },
+];
+
+// ── Express Kitchen menu: pizzas with sizes ─────────────────────
+const PIZZA_SIZES = ["Small", "Regular", "Large", "Regular Kabab Stuffed", "Large Kabab Stuffed"];
+const PIZZA_NOTE = "Stuffed crust available in Regular and Large with cheese or chicken seekh kabab.";
+const PIZZA_PHOTOS = [
+  photo("1565299624946-b28f40a0ae38"),
+  photo("1513104890138-7c749659a591"),
+  photo("1574071318508-1cdbab80d002"),
+];
+
+// [name, prices in the same order as the sizes, isHotSelling]
+const PIZZA_PRICES = [
+  ["Chicken Tikka Pizza", [379, 709, 1119, 1079, 1659], false],
+  ["Chicken Fajita Pizza", [379, 709, 1119, 1079, 1659], false],
+  ["Fajita Sicilian Pizza", [379, 709, 1119, 1079, 1659], false],
+  ["Chicken Supreme Pizza", [409, 829, 1259, 1079, 1759], false],
+  ["Cheese Lover Pizza", [409, 779, 1259, 1079, 1759], false],
+  ["Veggie Lover Pizza", [349, 729, 1046, 1046, 1659], false],
+  ["Chicken Tikka Supreme Pizza", [409, 799, 1259, 1205, 1759], false],
+  ["Chicken Fajita Supreme Pizza", [409, 799, 1259, 1205, 1759], false],
+  ["Cream & Cheese Pizza", [499, 1029, 1599, 1259, 1929], false],
+  ["Afghani Tikka Pizza", [499, 1029, 1599, 1259, 1929], false],
+  ["Arabian Ranch Pizza", [499, 1029, 1599, 1259, 1929], true],
+  ["Mayo Malai Boti Pizza", [499, 1029, 1599, 1259, 1929], true],
+  ["Spicy Ranch Pizza", [499, 1029, 1599, 1259, 1929], true],
+  ["Behari Kabab Pizza", [499, 1029, 1599, 1259, 1929], true],
+  ["Peri Peri Pizza", [499, 1029, 1599, 1259, 1929], true],
+  ["Kababi Nawabi Pizza", [499, 1029, 1599, 1259, 1929], true],
+  ["Tex Max Pizza", [499, 1029, 1599, 1259, 1929], true],
+  ["Cloudy Max Pizza", [499, 1029, 1599, 1259, 1929], true],
+  ["Dynamite Pizza", [499, 1029, 1599, 1259, 1929], true],
+];
+
+const sized = (names, prices) => names.map((name, index) => ({ name, price: prices[index] }));
+
+const PIZZAS = [
+  ...PIZZA_PRICES.map(([name, prices, hot], index) => ({
+    name,
+    category: "Pizza",
+    price: Math.min(...prices), // lowest size price, shown as "From Rs …"
+    description: PIZZA_NOTE,
+    image: PIZZA_PHOTOS[index % PIZZA_PHOTOS.length],
+    isPopular: hot,
+    variants: sized(PIZZA_SIZES, prices),
+  })),
+  {
+    // Crown Crust only comes stuffed.
+    name: "Crown Crust Pizza",
+    category: "Pizza",
+    price: 1259,
+    description: `Our hot-sale crown crust, served only with kabab-stuffed crust. ${PIZZA_NOTE}`,
+    image: PIZZA_PHOTOS[1],
+    isPopular: true,
+    variants: sized(["Regular Kabab Stuffed", "Large Kabab Stuffed"], [1259, 1929]),
+  },
+];
+
+const VEGGIE_SPECIAL = [
+  {
+    name: "Veggie Wrap",
+    category: "Veggie Special",
+    price: 349,
+    description: "Crunchy vegetables, cheese and garlic mayo rolled in a soft tortilla.",
+    image: photo("1626700051175-6818013e1d4f"),
+  },
+  {
+    name: "Veggie Paratha Roll",
+    category: "Veggie Special",
+    price: 299,
+    description: "Spiced vegetables and mint chutney wrapped in a flaky paratha.",
+    image: photo("1561651823-34feb02250e4"),
+  },
+  {
+    name: "Veggie Burger",
+    category: "Veggie Special",
+    price: 349,
+    description: "Crispy vegetable patty with lettuce, tomato and our signature sauce.",
+    image: photo("1571091718767-18b5b1457add"),
+  },
+  {
+    name: "Veggie Mexican Sandwich",
+    category: "Veggie Special",
+    price: 449,
+    description: "Toasted sandwich loaded with beans, peppers, jalapeños and melted cheese.",
+    image: photo("1599974579688-8dbdd335c77f"),
+  },
+];
+
+const TOPPING_SIZES = ["Small", "Regular", "Large"];
+const EXTRAS = [
+  {
+    name: "Extra Cheese",
+    category: "Extras",
+    price: 99,
+    description: "Extra cheese topping for your pizza — pick the size that matches your pizza.",
+    image: PIZZA_PHOTOS[0],
+    variants: sized(TOPPING_SIZES, [99, 129, 229]),
+  },
+  {
+    name: "Extra Chicken",
+    category: "Extras",
+    price: 99,
+    description: "Extra chicken topping for your pizza — pick the size that matches your pizza.",
+    image: photo("1599487488170-d11ec9c172f0"),
+    variants: sized(TOPPING_SIZES, [99, 129, 199]),
+  },
+  {
+    name: "Extra Vegetable",
+    category: "Extras",
+    price: 49,
+    description: "Extra vegetable topping for your pizza — pick the size that matches your pizza.",
+    image: photo("1604908176997-125f25cc6f3d"),
+    variants: sized(TOPPING_SIZES, [49, 79, 89]),
+  },
+  {
+    name: "Dip Sauce",
+    category: "Extras",
+    price: 50,
+    description: "Garlic mayo or spicy dip on the side.",
+    image: photo("1601050690117-94f5f6fa8bd7"),
+  },
 ];
 
 // `category` is the category name above; seed.js swaps it for the real ObjectId.
@@ -370,6 +509,11 @@ export const MENU_ITEMS = [
     isDeal: true,
     dealIncludes: ["1 × Zinger Burger", "1 × Fries (Regular)", "1 × Soft Drink (345 ml)"],
   },
+
+  // ── Express Kitchen additions ────────────────────────────────
+  ...PIZZAS,
+  ...VEGGIE_SPECIAL,
+  ...EXTRAS,
 ];
 
 // 8 sample orders across every status, spread over the last 7 days,

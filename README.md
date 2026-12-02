@@ -1,4 +1,4 @@
-# Chai & Grill — Online Food Ordering System
+# Chai & Grill — Express Kitchen · Online Food Ordering System
 
 Chai & Grill is a local chai, BBQ and karahi restaurant in Pakistan that used to take every order by hand on
 WhatsApp: customers asked for prices, staff worked out deals and delivery charges, and every order had to be
@@ -12,8 +12,9 @@ or online, then track their order in real time. The kitchen runs everything from
 ## Features
 
 ### For customers
-- **Home page** – hero, *Today's Deals*, *Popular items*, live open/closed badge, “how it works”
-- **Menu** – category tabs, instant search, food photos, deal contents, bestseller and low-stock badges; sold-out and unavailable items are greyed out
+- **Home page** – black hero with “Near, far, wherever you are — we are delivering!”, *Hot selling*, *Today's Deals*, *Our Branches* (both Sukkur branches with tap-to-call numbers), live open/closed badge, “how it works”
+- **Menu** – category tabs (Pizza, Chai & Drinks, Paratha & Breakfast, BBQ & Grill, Karahi & Handi, Rolls & Burgers, Deals, Veggie Special, Extras), instant search, food photos, deal contents, “Hot Selling” and low-stock badges; sold-out and unavailable items are greyed out
+- **Pizza sizes** – Small, Regular, Large, Regular Kabab Stuffed and Large Kabab Stuffed, each with its own price; cards show “From Rs …” and a size picker. The same pizza in two sizes is two separate cart lines, and the chosen size is shown in the cart, checkout, success page, tracking, My Orders and the kitchen board
 - **Cart saved in MongoDB** – follows the customer across devices; change quantities, remove items, clear the cart; live subtotal, delivery charge and total
 - **Checkout** – name, mobile, alternative mobile, address, street address and notes (name/phone pre-filled from the account, address remembered from the last order); Pakistani number validation (`03XXXXXXXXX`); Cash on Delivery or Online payment
 - **Simulated online payment** – a payment page clearly labelled *“Demo payment — no real money”* with a short fake processing delay
@@ -25,13 +26,13 @@ or online, then track their order in real time. The kitchen runs everything from
 ### For the kitchen (admin only)
 - **Dashboard** – today's orders, today's revenue, pending orders, top 5 selling items, last 10 orders
 - **Orders board** – kanban columns per status, one-click *move to next status* and *cancel*, auto-refresh every 10 seconds, highlighted new orders with a toast and a tab-title counter
-- **Menu management** – create, edit, delete (with confirmation), toggle availability, edit stock inline, mark as deal or popular
+- **Menu management** – create, edit, delete (with confirmation), toggle availability, edit stock inline, mark as deal or popular, add/edit/remove sizes with their own prices
 - **Categories** – create, rename, reorder, delete (blocked while items still use the category)
 - **Settings** – delivery charge, free-delivery threshold, open/closed switch, WhatsApp number, opening hours
 - **Users** – every account with its order count and total spent
 
 ### Built-in business rules
-- **Prices are never trusted from the browser.** At checkout the server reads the saved cart and prices every item from the database, then calculates the subtotal, delivery charge and total itself (`lib/orders.js`, `lib/pricing.js`).
+- **Prices are never trusted from the browser.** At checkout the server reads the saved cart and prices every item — and every chosen size — from the database, then calculates the subtotal, delivery charge and total itself (`lib/orders.js`, `lib/pricing.js`).
 - **Delivery charge** comes from Settings and is free when the subtotal reaches the free-delivery threshold.
 - **Stock is reserved atomically.** Each item is decremented with a conditional update (`stock >= quantity`), so two customers can never buy the last portion. If any item fails, stock already taken is given back and the order is rejected with a message naming the item. `stock: null` means unlimited.
 - **Closed restaurant** – checkout is refused with “Restaurant is closed…” while Settings.isOpen is off.
@@ -131,7 +132,7 @@ npm run dev                     # http://localhost:3000
 | `npm run dev` | Start the development server |
 | `npm run build` | Production build |
 | `npm start` | Run the production build |
-| `npm run seed` | **Clears** the database and inserts categories, 38 menu items (4 deals), users, settings and 8 sample orders |
+| `npm run seed` | **Clears** the database and inserts 9 categories, the full Express Kitchen menu (20 pizzas with sizes, veggie specials, extras, chai, BBQ, karahi, rolls and 4 deals), users, settings with both Sukkur branches, and 8 sample orders |
 | `npm run export-db` | Exports every collection to `database/<collection>.json` |
 
 ### Demo accounts

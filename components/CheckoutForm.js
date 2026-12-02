@@ -10,7 +10,7 @@ import OrderSummary from "@/components/OrderSummary";
 import { ListSkeleton } from "@/components/Skeletons";
 import { api } from "@/lib/fetcher";
 import { PHONE_REGEX } from "@/lib/constants";
-import { formatPrice } from "@/lib/utils";
+import { formatPrice, itemLabel } from "@/lib/utils";
 import { AlertIcon, BagIcon, CardIcon, CashIcon, LockIcon, MapPinIcon, Spinner } from "@/components/icons";
 
 const PAYMENT_OPTIONS = [
@@ -54,7 +54,7 @@ export default function CheckoutForm({ defaults, isOpen, openingHours, remembere
   if (placed) {
     return (
       <div className="card flex flex-col items-center gap-3 p-12 text-center" role="status">
-        <Spinner className="h-8 w-8 text-grill-600" />
+        <Spinner className="h-8 w-8 text-grill-700" />
         <p className="font-semibold">Order placed! Taking you to the next step…</p>
       </div>
     );
@@ -236,9 +236,9 @@ export default function CheckoutForm({ defaults, isOpen, openingHours, remembere
         >
           <ul className="mt-5 space-y-2 border-t border-chai-100 pt-4 text-sm">
             {cart.items.map((line) => (
-              <li key={line.menuItemId} className="flex justify-between gap-3">
+              <li key={line.key} className="flex justify-between gap-3">
                 <span className={line.problem ? "text-red-700" : "text-chai-700"}>
-                  {line.quantity} × {line.name}
+                  {line.quantity} × {itemLabel(line.name, line.variantName)}
                   {line.problem && <span className="block text-xs font-semibold">{line.problem}</span>}
                 </span>
                 <span className="shrink-0 font-semibold">{formatPrice(line.lineTotal)}</span>

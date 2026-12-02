@@ -158,7 +158,17 @@ export default function MenuManager({ initialItems, categories }) {
                           </div>
                         </div>
                       </td>
-                      <td className="px-3 py-3 font-semibold">{formatPrice(item.price)}</td>
+                      <td className="px-3 py-3 font-semibold">
+                        {item.variants.length > 0 ? (
+                          <>
+                            <span className="text-xs font-medium text-chai-500">From </span>
+                            {formatPrice(item.price)}
+                            <span className="block text-xs font-medium text-chai-500">{item.variants.length} sizes</span>
+                          </>
+                        ) : (
+                          formatPrice(item.price)
+                        )}
+                      </td>
                       <td className="px-3 py-3">
                         <StockEditor
                           item={item}

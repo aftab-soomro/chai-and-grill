@@ -27,6 +27,8 @@ export async function POST(request) {
 
     const created = await MenuItem.create({
       ...data,
+      // With sizes, the item's price is the cheapest size (shown as "From Rs …").
+      price: data.variants.length > 0 ? Math.min(...data.variants.map((variant) => variant.price)) : data.price,
       dealIncludes: data.isDeal ? data.dealIncludes : [],
       slug: await uniqueSlug(MenuItem, data.name),
     });

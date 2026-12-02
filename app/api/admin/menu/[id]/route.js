@@ -24,6 +24,8 @@ export async function PATCH(request, { params }) {
     const updates = { ...data };
     if (data.name) updates.slug = await uniqueSlug(MenuItem, data.name, itemId);
     if (data.isDeal === false) updates.dealIncludes = [];
+    // With sizes, the item's price is the cheapest size (shown as "From Rs …").
+    if (data.variants?.length > 0) updates.price = Math.min(...data.variants.map((variant) => variant.price));
 
     const item = await MenuItem.findByIdAndUpdate(itemId, { $set: updates }, { returnDocument: "after", runValidators: true })
       .populate("category", "name slug sortOrder")
