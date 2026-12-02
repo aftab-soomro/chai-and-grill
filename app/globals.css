@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+/* ── Brand tokens ─────────────────────────────────────────────
+   chai  = deep tea browns (text, dark surfaces)
+   grill = charcoal-fire orange (actions, highlights)
+   cream = warm paper backgrounds                              */
+@theme {
+  --color-cream-50: #fffcf7;
+  --color-cream-100: #fdf7ee;
+  --color-cream-200: #f8ecdb;
+  --color-cream-300: #f1dcc0;
+
+  --color-chai-50: #f9f4ef;
+  --color-chai-100: #efe3d6;
+  --color-chai-200: #dfc7af;
+  --color-chai-300: #c9a585;
+  --color-chai-400: #a97e5c;
+  --color-chai-500: #8b6142;
+  --color-chai-600: #6f4a31;
+  --color-chai-700: #573826;
+  --color-chai-800: #3f281b;
+  --color-chai-900: #2c1b12;
+  --color-chai-950: #1d110b;
+
+  --color-grill-50: #fff5ed;
+  --color-grill-100: #ffe6d3;
+  --color-grill-200: #ffc9a5;
+  --color-grill-300: #fea56d;
+  --color-grill-400: #f97d38;
+  --color-grill-500: #ec6417;
+  --color-grill-600: #c84b0f; /* 4.7:1 on white — safe for button text */
+  --color-grill-700: #a63c0e;
+  --color-grill-800: #853213;
+  --color-grill-900: #6c2b13;
+
+  --shadow-card: 0 1px 2px rgb(44 27 18 / 0.05), 0 10px 28px -14px rgb(44 27 18 / 0.22);
+  --shadow-lift: 0 2px 6px rgb(44 27 18 / 0.08), 0 22px 44px -18px rgb(44 27 18 / 0.38);
+
+  --animate-fade-up: fade-up 0.35s ease-out both;
+  --animate-toast-in: toast-in 0.25s ease-out both;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes toast-in {
+    from {
+      opacity: 0;
+      transform: translateY(-8px) scale(0.98);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
+/* Fonts come from next/font (see app/layout.js) as CSS variables. */
+@theme inline {
+  --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-heading), ui-serif, Georgia, serif;
+}
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-cream-100 text-chai-900 antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  /* Clear, high-contrast keyboard focus everywhere */
+  :focus-visible {
+    outline: 3px solid var(--color-grill-500);
+    outline-offset: 2px;
+  }
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]) {
+    cursor: pointer;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold whitespace-nowrap transition-colors duration-150 select-none disabled:cursor-not-allowed disabled:opacity-55;
+  }
+  .btn-primary {
+    @apply bg-grill-600 text-white shadow-sm hover:bg-grill-700 active:bg-grill-800;
+  }
+  .btn-dark {
+    @apply bg-chai-900 text-cream-50 hover:bg-chai-800;
+  }
+  .btn-outline {
+    @apply border border-chai-200 bg-white text-chai-900 hover:border-chai-300 hover:bg-cream-50;
+  }
+  .btn-ghost {
+    @apply text-chai-700 hover:bg-chai-50 hover:text-chai-900;
+  }
+  .btn-danger {
+    @apply bg-red-600 text-white hover:bg-red-700;
+  }
+  .btn-whatsapp {
+    @apply bg-[#128c4a] text-white hover:bg-[#0f7a40];
+  }
+  .btn-sm {
+    @apply px-3.5 py-1.5 text-xs;
+  }
+  .btn-lg {
+    @apply px-7 py-3.5 text-base;
+  }
+
+  .input {
+    @apply block w-full rounded-xl border border-chai-200 bg-white px-4 py-2.5 text-sm text-chai-900 shadow-sm transition placeholder:text-chai-400 focus:border-grill-500 focus:ring-4 focus:ring-grill-500/15 focus:outline-none disabled:bg-cream-100 disabled:text-chai-500;
+  }
+  .input-error {
+    @apply border-red-400 focus:border-red-500 focus:ring-red-500/15;
+  }
+  .label {
+    @apply mb-1.5 block text-sm font-semibold text-chai-800;
+  }
+  .field-error {
+    @apply mt-1.5 text-xs font-medium text-red-700;
+  }
+  .card {
+    @apply rounded-3xl border border-chai-100 bg-white shadow-card;
+  }
+  .skeleton {
+    @apply animate-pulse rounded-xl bg-chai-100;
+  }
+  .eyebrow {
+    @apply text-xs font-bold tracking-[0.16em] text-grill-700 uppercase;
+  }
+}
